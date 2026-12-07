@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://luckuszon-web.github.io/NikolajHoyer/sitemap.xml
+Sitemap: https://tomrernikolaj.dk/sitemap.xml
