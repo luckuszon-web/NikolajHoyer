@@ -122,13 +122,33 @@
 
   // Galleri-filter og lightbox
   var items = $$('.gallery-item');
+  var moreBtn = $('#gallery-more');
+  var PAGE = 12;
+  var galleryCat = 'alle';
+  var galleryLimit = PAGE;
+  function renderGallery() {
+    var matches = items.filter(function (i) { return galleryCat === 'alle' || i.dataset.cat === galleryCat; });
+    items.forEach(function (i) { i.hidden = true; });
+    matches.forEach(function (i, n) { i.hidden = n >= galleryLimit; });
+    var rest = matches.length - galleryLimit;
+    moreBtn.hidden = rest <= 0;
+    moreBtn.textContent = 'Vis flere projekter (' + Math.max(rest, 0) + ')';
+  }
   $$('.gf-btn').forEach(function (btn) {
     btn.addEventListener('click', function () {
-      var cat = btn.dataset.filter;
+      galleryCat = btn.dataset.filter;
+      galleryLimit = PAGE;
       $$('.gf-btn').forEach(function (b) { b.classList.toggle('active', b === btn); b.setAttribute('aria-pressed', String(b === btn)); });
-      items.forEach(function (item) { item.hidden = !(cat === 'alle' || item.dataset.cat === cat); });
+      renderGallery();
     });
   });
+  moreBtn.addEventListener('click', function () {
+    var first = items.filter(function (i) { return i.hidden && (galleryCat === 'alle' || i.dataset.cat === galleryCat); })[0];
+    galleryLimit += PAGE;
+    renderGallery();
+    if (first) first.focus({ preventScroll: true });
+  });
+  renderGallery();
 
   var lb = $('#lightbox');
   var lbImg = $('#lightbox-img');

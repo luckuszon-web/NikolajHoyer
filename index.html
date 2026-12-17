@@ -47,7 +47,7 @@
   <link rel="preload" href="images/hero.webp" as="image"/>
   <link rel="icon" href="favicon.ico" sizes="any"/>
   <link rel="icon" type="image/jpeg" href="images/logo.jpeg"/>
-  <link rel="stylesheet" href="css/style.css?v=20261217"/>
+  <link rel="stylesheet" href="css/style.css?v=20261217c"/>
 </head>
 <body>
 
@@ -61,7 +61,10 @@
         <li><a href="#galleri">Galleri</a></li>
       </ul>
     </nav>
-    <a href="#kontakt" class="nav-cta">Kontakt</a>
+    <div class="nav-actions">
+      <a href="tel:+4553542726" class="nav-phone">53 54 27 26</a>
+      <a href="#kontakt" class="nav-cta">Få et tilbud</a>
+    </div>
     <button type="button" class="nav-toggle" id="nav-toggle" aria-label="Åbn menu" aria-expanded="false" aria-controls="mobile-menu">
       <span></span><span></span><span></span>
     </button>
@@ -71,7 +74,8 @@
     <a href="#om">Om</a>
     <a href="#prisberegner">Prisberegner</a>
     <a href="#galleri">Galleri</a>
-    <a href="#kontakt" class="nav-cta">Kontakt</a>
+    <a href="tel:+4553542726">Ring 53 54 27 26</a>
+    <a href="#kontakt" class="nav-cta">Få et tilbud</a>
   </div>
 
   <main id="top">
@@ -85,9 +89,13 @@
       <p>Nikolaj Høyer er tømrermester med alsidigt speciale inden for faget.</p>
       <div class="hero-ctas">
         <a href="#kontakt" class="btn">Få et gratis tilbud</a>
-        <a href="#ydelser" class="btn btn-light">Se ydelser</a>
+        <a href="tel:+4553542726" class="btn btn-light">Ring 53 54 27 26</a>
       </div>
-      <p class="hero-facts">Terrasser · Hegn · Hele Nordsjælland · Gratis besigtigelse</p>
+      <ul class="hero-facts">
+        <li>Terrasser og hegn</li>
+        <li>Hele Nordsjælland</li>
+        <li>Gratis besigtigelse</li>
+      </ul>
     </div>
   </section>
 
@@ -312,7 +320,7 @@
       <button type="button" class="gf-btn" data-filter="indvendigt" aria-pressed="false">Indvendigt</button>
       <button type="button" class="gf-btn" data-filter="ovrige" aria-pressed="false">Øvrige projekter</button>
     </div>
-    <div class="gallery-grid">
+    <div class="gallery-grid" id="gallery-grid">
         <button type="button" class="gallery-item" data-cat="terrasse"><img src="images/galleri/terrasse1.webp" loading="lazy" alt="Træterrasse med trykimprægneret bræddegulv – tømrerarbejde i Nordsjælland" width="400" height="300"/></button>
         <button type="button" class="gallery-item" data-cat="terrasse"><img src="images/galleri/terrasse2.webp" loading="lazy" alt="Trædæk med præcise afstandsholdere – udendørs tømrerprojekt af Nikolaj Høyer" width="400" height="300"/></button>
         <button type="button" class="gallery-item" data-cat="terrasse"><img src="images/galleri/terrasse3.webp" loading="lazy" alt="Rumlig haveterrasse i naturligt træ – udført af tømrermester Nikolaj Høyer" width="400" height="300"/></button>
@@ -365,6 +373,7 @@
         <button type="button" class="gallery-item" data-cat="ovrige"><img src="images/galleri/Tag1.webp" loading="lazy" alt="Tagkonstruktion udført af tømrer Nikolaj Høyer i Nordsjælland" width="400" height="300"/></button>
         <button type="button" class="gallery-item" data-cat="ovrige"><img src="images/galleri/Tag2.webp" loading="lazy" alt="Tagarbejde og konstruktion udført af tømrermester Nikolaj Høyer" width="400" height="300"/></button>
     </div>
+    <button type="button" class="btn gallery-more" id="gallery-more" hidden>Vis flere projekter</button>
   </section>
 
   <section class="section" id="kontakt">
@@ -427,6 +436,6 @@
     </div>
   </div>
 
-  <script src="js/main.js?v=20261217" defer></script>
+  <script src="js/main.js?v=20261217c" defer></script>
 </body>
 </html>
