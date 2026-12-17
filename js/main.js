@@ -31,73 +31,32 @@
   toggle.addEventListener('click', function () { setMenu(toggle.getAttribute('aria-expanded') !== 'true'); });
   $$('a', mobileMenu).forEach(function (a) { a.addEventListener('click', function () { setMenu(false); }); });
 
-  // Ydelser-karrusel: autorul hvert 8. sekund, stopper for altid ved klik
-  var track = $('#svc-track');
-  var prev = $('#svc-prev');
-  var next = $('#svc-next');
-  var idx = 0;
-  var timer = null;
-  function visibleCount() { return window.innerWidth > 900 ? 3 : window.innerWidth > 560 ? 2 : 1; }
-  function go(dir, wrap) {
-    var max = Math.max(0, track.children.length - visibleCount());
-    idx = (wrap && idx >= max) ? 0 : Math.max(0, Math.min(idx + dir, max));
-    var step = track.children[0].offsetWidth + parseFloat(getComputedStyle(track).columnGap || 0);
-    track.style.transform = 'translateX(' + (-idx * step) + 'px)';
-    prev.disabled = idx === 0;
-    next.disabled = idx >= max;
-  }
-  function stopAuto() { clearInterval(timer); timer = null; }
-  prev.addEventListener('click', function () { stopAuto(); go(-1); });
-  next.addEventListener('click', function () { stopAuto(); go(1); });
-  track.addEventListener('pointerdown', stopAuto);
-  window.addEventListener('resize', function () { idx = 0; go(0); });
-  go(0);
-  if (!reduceMotion) {
-    timer = setInterval(function () { go(1, true); }, 8000);
-    var carousel = $('.carousel');
-    carousel.addEventListener('mouseenter', function () { if (timer) { clearInterval(timer); timer = 'paused'; } });
-    carousel.addEventListener('mouseleave', function () { if (timer === 'paused') timer = setInterval(function () { go(1, true); }, 8000); });
-  }
-
   // Prisberegner
   var P = {
-    traesorter: ['Trykimprægneret fyr', 'Thermofyr', 'Jatoba', 'Cumaru', 'Ipé'],
     traePriser: [650, 950, 1250, 1300, 1600],
-    komplexLabels: ['Enkel', 'Standard', 'Hævet / L-form'],
     komplexFactor: [1.0, 1.25, 1.6],
-    gelaenderLabels: ['Nej', 'Enkelt side', 'Rundt'],
-    hegntyper: ['Plankeværk', 'Lodret lamel', 'Vandret lamel'],
     hegntypeFactor: [1.0, 1.1, 1.15],
-    laageLabels: ['Ingen', 'Enkelt låge', 'Dobbelt låge'],
     laagePris: [0, 3200, 5500]
   };
   var calcType = 'terrasse';
-  var val = function (id) { return +document.getElementById(id).value; };
+  var num = function (id) { return +document.getElementById(id).value; };
+  var pick = function (name) { return +$('input[name="' + name + '"]:checked').value; };
   var out = function (id, text) { document.getElementById(id).textContent = text; };
   function fmt(n) { return 'fra ' + (Math.round(n / 500) * 500).toLocaleString('da-DK') + ' kr.'; }
 
   function calcUpdate() {
     var total;
     if (calcType === 'terrasse') {
-      var areal = val('c-areal'), ts = val('c-traesort'), kx = val('c-komplex'), gel = val('c-gelaender'), ned = val('c-nedrivning');
+      var areal = num('c-areal'), ts = pick('traesort'), kx = pick('komplex'), gel = pick('gelaender'), ned = pick('nedrivning');
       out('c-areal-out', areal + ' m²');
-      out('c-traesort-out', P.traesorter[ts]);
-      out('c-komplex-out', P.komplexLabels[kx]);
-      out('c-gelaender-out', P.gelaenderLabels[gel]);
-      out('c-nedrivning-out', ned ? 'Ja' : 'Nej');
-      $$('#c-traetags .c-tag').forEach(function (el, i) { el.classList.toggle('active', i === ts); });
       total = areal * (P.traePriser[ts] + 550) * P.komplexFactor[kx];
       if (gel === 1) total += areal * 0.4 * 950;
       if (gel === 2) total += Math.sqrt(areal) * 4 * 950;
       if (ned) total += areal * 180 + 2500;
     } else {
-      var meter = val('c-meter'), hoejde = val('c-hoejde'), ht = val('c-hegntype'), laage = val('c-laage'), gammel = val('c-gammel');
+      var meter = num('c-meter'), hoejde = num('c-hoejde'), ht = pick('hegntype'), laage = pick('laage'), gammel = pick('gammel');
       out('c-meter-out', meter + ' m');
       out('c-hoejde-out', hoejde + ' cm');
-      out('c-hegntype-out', P.hegntyper[ht]);
-      out('c-laage-out', P.laageLabels[laage]);
-      out('c-gammel-out', gammel ? 'Ja' : 'Nej');
-      $$('#c-hegntags .c-tag').forEach(function (el, i) { el.classList.toggle('active', i === ht); });
       var hoejdeFactor = 0.7 + (hoejde - 120) / 100 * 0.3;
       total = meter * 660 * P.hegntypeFactor[ht] * hoejdeFactor + P.laagePris[laage];
       if (gammel) total += meter * 120 + 1500;
@@ -117,7 +76,8 @@
       calcUpdate();
     });
   });
-  $$('.c-range').forEach(function (r) { r.addEventListener('input', calcUpdate); });
+  $('.calc-sliders').addEventListener('input', calcUpdate);
+  $('.calc-sliders').addEventListener('change', calcUpdate);
   calcUpdate();
 
   // Galleri-filter og lightbox
