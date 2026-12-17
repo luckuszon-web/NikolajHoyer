@@ -1,49 +1,38 @@
 <!DOCTYPE html>
-<html lang="da">
+<html lang="da" class="no-js">
 <head>
   <meta charset="UTF-8"/>
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <title>Tømrer Nikolaj Høyer – Terrasser & Hegn i Nordsjælland</title>
-  <meta name="description" content="Tømrermester Nikolaj Høyer specialiserer sig i terrasser, hegn og indendørs tømrerarbejde i Nordsjælland. Få et gratis tilbud i dag – tlf. +45 53 54 27 26."/>
-  <meta name="keywords" content="tømrer Nordsjælland, terrasse Nordsjælland, hegn tømrer, tømrermester, træterrasse, trædæk, haveterrasse, hegnslåger, indendørs tømrer, Nikolaj Høyer"/>
-  <meta name="author" content="Nikolaj Høyer"/>
+  <title>Tømrer Nikolaj Høyer · Terrasser og hegn i Nordsjælland</title>
+  <meta name="description" content="Tømrermester Nikolaj Høyer bygger terrasser, hegn og udfører indendørs tømrerarbejde i Nordsjælland. Få et gratis tilbud på tlf. +45 53 54 27 26."/>
   <meta name="robots" content="index, follow"/>
   <link rel="canonical" href="https://tomrernikolaj.dk/"/>
   <link rel="sitemap" type="application/xml" href="sitemap.xml"/>
 
-  <!-- Open Graph -->
   <meta property="og:type" content="website"/>
-  <meta property="og:title" content="Tømrer Nikolaj Høyer – Terrasser & Hegn i Nordsjælland"/>
-  <meta property="og:description" content="Tømrermester med speciale i terrasser, hegn og tømrerarbejde i Nordsjælland. Håndværk af høj kvalitet – kontakt os for et gratis tilbud."/>
+  <meta property="og:title" content="Tømrer Nikolaj Høyer · Terrasser og hegn i Nordsjælland"/>
+  <meta property="og:description" content="Tømrermester med speciale i terrasser, hegn og tømrerarbejde i Nordsjælland. Gratis og uforpligtende tilbud."/>
   <meta property="og:image" content="https://tomrernikolaj.dk/images/hero.jpeg"/>
   <meta property="og:url" content="https://tomrernikolaj.dk/"/>
   <meta property="og:locale" content="da_DK"/>
   <meta property="og:site_name" content="Tømrer Nikolaj Høyer"/>
-
-  <!-- Twitter Card -->
   <meta name="twitter:card" content="summary_large_image"/>
-  <meta name="twitter:title" content="Tømrer Nikolaj Høyer – Terrasser & Hegn i Nordsjælland"/>
-  <meta name="twitter:description" content="Tømrermester med speciale i terrasser, hegn og tømrerarbejde i Nordsjælland."/>
-  <meta name="twitter:image" content="https://tomrernikolaj.dk/images/hero.jpeg"/>
 
-  <!-- Struktureret data: LocalBusiness -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
-    "@type": "LocalBusiness",
+    "@type": "HomeAndConstructionBusiness",
     "name": "Tømrer Nikolaj Høyer",
     "description": "Tømrermester med speciale i terrasser, hegn og tømrerarbejde i Nordsjælland.",
     "url": "https://tomrernikolaj.dk/",
     "logo": "https://tomrernikolaj.dk/images/logo.jpeg",
     "image": "https://tomrernikolaj.dk/images/hero.jpeg",
     "telephone": "+4553542726",
+    "email": "nikolaj.hyer@gmail.com",
     "vatID": "DK42435120",
-    "areaServed": {
-      "@type": "GeoRegion",
-      "name": "Nordsjælland"
-    },
-    "serviceType": ["Terrasser", "Hegn & låger", "Indvendigt tømrerarbejde"],
-    "priceRange": "$$",
+    "areaServed": { "@type": "AdministrativeArea", "name": "Nordsjælland" },
+    "address": { "@type": "PostalAddress", "addressRegion": "Nordsjælland", "addressCountry": "DK" },
+    "knowsAbout": ["Terrasser", "Hegn og låger", "Carporte og skure", "Renovering", "Døre og vinduer", "Indvendigt tømrerarbejde"],
     "openingHoursSpecification": {
       "@type": "OpeningHoursSpecification",
       "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday"],
@@ -53,1031 +42,391 @@
   }
   </script>
 
-  <link rel="preload" as="image" href="images/hero.jpeg"/>
+  <link rel="preload" href="fonts/outfit-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin/>
+  <link rel="preload" href="fonts/libre-baskerville-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin/>
+  <link rel="preload" href="images/hero.webp" as="image"/>
+  <link rel="icon" href="favicon.ico" sizes="any"/>
   <link rel="icon" type="image/jpeg" href="images/logo.jpeg"/>
-  <link rel="preconnect" href="https://fonts.googleapis.com"/>
-  <link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Outfit:wght@300;400;500&display=swap" rel="stylesheet"/>
-  <style>
-    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-
-    :root {
-      --black: #2A2118;
-      --gray:  #4A3F35;
-      --light: #DDD5C8;
-      --bg:    #FAF7F3;
-      --bg2:   #F2EDE5;
-      --green: #5C4A32;
-    }
-
-    html { scroll-behavior: smooth; overflow-x: hidden; }
-    body { font-family: 'Outfit', sans-serif; background: var(--bg); color: var(--black); overflow-x: hidden; -webkit-text-size-adjust: 100%; }
-
-    /* NAV */
-    nav {
-      position: fixed; top: 0; left: 0; right: 0; z-index: 100;
-      display: flex; align-items: center; justify-content: space-between;
-      padding: 1.4rem 4rem;
-      background: rgba(250,247,243,0.96);
-      backdrop-filter: blur(12px);
-      border-bottom: 1px solid var(--light);
-    }
-    .nav-logo { display: flex; align-items: center; text-decoration: none; }
-    .nav-logo-img { height: 60px; width: auto; mix-blend-mode: multiply; }
-    .nav-links { display: flex; gap: 2.5rem; list-style: none; }
-    .nav-links a { text-decoration: none; color: var(--gray); font-size: 0.8rem; font-weight: 400; letter-spacing: 0.06em; text-transform: uppercase; transition: color 0.2s; }
-    .nav-links a:hover { color: var(--black); }
-    .nav-cta { font-size: 0.8rem; font-weight: 500; color: var(--black); text-decoration: none; border: 1px solid var(--black); padding: 0.5rem 1.2rem; letter-spacing: 0.04em; transition: background 0.2s, color 0.2s; }
-    .nav-cta:hover { background: var(--black); color: white; }
-    .nav-hamburger { display: none; flex-direction: column; gap: 5px; background: none; border: none; cursor: pointer; padding: 4px; }
-    .nav-hamburger span { display: block; width: 24px; height: 2px; background: var(--black); transition: all 0.3s; }
-    .nav-hamburger.open span:nth-child(1) { transform: translateY(7px) rotate(45deg); }
-    .nav-hamburger.open span:nth-child(2) { opacity: 0; }
-    .nav-hamburger.open span:nth-child(3) { transform: translateY(-7px) rotate(-45deg); }
-    .nav-mobile { display: none; position: fixed; top: 0; left: 0; right: 0; bottom: 0; background: var(--bg); z-index: 99; flex-direction: column; align-items: center; justify-content: center; gap: 2.5rem; }
-    .nav-mobile.open { display: flex; }
-    .nav-mobile a { text-decoration: none; color: var(--black); font-size: 1.2rem; letter-spacing: 0.08em; text-transform: uppercase; font-weight: 400; }
-    .nav-mobile .nav-cta { font-size: 1rem; margin-top: 1rem; }
-
-    /* HERO */
-    .hero {
-      min-height: 100vh;
-      background: linear-gradient(to bottom, rgba(30,20,10,0.52) 0%, rgba(20,14,6,0.65) 100%),
-        url('images/hero.jpeg') center center / cover no-repeat;
-      display: flex; align-items: center; justify-content: center;
-      text-align: center; padding: 10rem 6vw 6rem;
-      position: relative;
-    }
-
-    .hero-badge { display: block; font-size: 0.7rem; letter-spacing: 0.2em; text-transform: uppercase; color: rgba(255,255,255,0.95); margin-bottom: 2rem; animation: fadeUp 0.8s ease both; }
-    .hero h1 { font-family: 'Libre Baskerville', serif; font-weight: 700; color: #ffffff; line-height: 1.05; margin-bottom: 1.2rem; animation: fadeUp 0.8s 0.1s ease both; }
-    .hero-title-main { display: block; font-size: clamp(3rem, 7vw, 5.5rem); }
-    .hero-title-sub { display: block; font-size: clamp(1.4rem, 3vw, 2.2rem); font-weight: 400; font-style: italic; color: rgba(255,255,255,0.9); margin-top: 0.6rem; }
-    .hero p { font-size: 0.95rem; font-weight: 300; line-height: 1.9; color: rgba(255,255,255,0.92); max-width: 380px; margin: 1.8rem auto 2.5rem; animation: fadeUp 0.8s 0.2s ease both; }
-    .hero-ctas { display: flex; gap: 1rem; justify-content: center; animation: fadeUp 0.8s 0.3s ease both; }
-    .hero-pills { display: flex; gap: 2.5rem; justify-content: center; margin-top: 4rem; animation: fadeUp 0.8s 0.4s ease both; }
-    .hero-pill { font-size: 0.72rem; letter-spacing: 0.1em; text-transform: uppercase; color: rgba(255,255,255,0.85); display: flex; align-items: center; gap: 0.5rem; }
-    .hero-pill::before { content: '★'; font-size: 0.55rem; color: #9E7A4A; }
-
-    /* BUTTONS */
-    .btn-primary { background: var(--black); color: white; padding: 0.85rem 2rem; border: none; font-family: 'Outfit', sans-serif; font-size: 0.85rem; font-weight: 500; letter-spacing: 0.04em; cursor: pointer; text-decoration: none; transition: background 0.2s, color 0.2s; display: inline-block; }
-    .btn-primary:hover { background: var(--green); color: white; }
-    .btn-ghost { background: var(--black); color: white; padding: 0.85rem 2rem; border: 1px solid var(--black); font-family: 'Outfit', sans-serif; font-size: 0.85rem; font-weight: 400; cursor: pointer; text-decoration: none; transition: background 0.2s, border-color 0.2s; display: inline-block; }
-    .btn-ghost:hover { background: var(--green); border-color: var(--green); }
-
-    /* SECTIONS */
-    .section { padding: 8rem 4rem; }
-    .section-label { font-size: 0.7rem; letter-spacing: 0.2em; text-transform: uppercase; color: var(--gray); margin-bottom: 1.2rem; display: block; }
-    .section-title { font-family: 'Libre Baskerville', serif; font-size: clamp(1.8rem, 3.5vw, 2.8rem); font-weight: 700; line-height: 1.2; color: var(--black); margin-bottom: 1rem; }
-    .section-sub { font-size: 0.95rem; font-weight: 300; line-height: 1.8; color: var(--gray); max-width: 480px; }
-
-    /* YDELSER */
-    .services { background: var(--bg); border-top: 1px solid var(--light); }
-    .services-header { display: flex; justify-content: space-between; align-items: flex-end; margin-bottom: 3rem; flex-wrap: wrap; gap: 2rem; }
-    .services-carousel { position: relative; display: flex; align-items: stretch; gap: 1rem; }
-    .carousel-viewport { overflow: hidden; flex: 1; min-width: 0; }
-    .carousel-track { display: flex; gap: 1.5rem; transition: transform 0.5s cubic-bezier(0.4,0,0.2,1); will-change: transform; }
-    .carousel-track .service-card { flex: 0 0 calc((100% - 3rem) / 3); min-width: 0; }
-    .carousel-btn {
-      flex-shrink: 0;
-      width: 44px; height: 44px;
-      border-radius: 50%;
-      border: 1px solid var(--light);
-      background: var(--bg2);
-      color: var(--black);
-      font-size: 1.1rem;
-      cursor: pointer;
-      align-self: center;
-      transition: border-color 0.2s, background 0.2s;
-      display: flex; align-items: center; justify-content: center;
-    }
-    .carousel-btn:hover { border-color: #C4A882; background: #f5ede2; }
-    .carousel-btn:disabled { opacity: 0.25; cursor: default; pointer-events: none; }
-    .service-card {
-      background: var(--bg2);
-      border: 1px solid var(--light);
-      border-radius: 12px;
-      padding: 2.5rem 2rem;
-      transition: box-shadow 0.2s, border-color 0.2s;
-    }
-    .service-card:hover {
-      border-color: #C4A882;
-      box-shadow: 0 4px 24px rgba(92,74,50,0.08);
-    }
-    .service-card h3 { font-family: 'Libre Baskerville', serif; font-size: 1.2rem; font-weight: 700; color: var(--black); margin-bottom: 1rem; }
-    .service-card p { font-size: 0.88rem; line-height: 1.8; color: var(--gray); font-weight: 400; }
-    .service-card ul { margin-top: 1.2rem; list-style: none; font-size: 0.85rem; line-height: 2.1; color: var(--gray); }
-    .service-card ul li::before { content: '— '; color: var(--light); }
-
-    /* OM */
-    .about { background: var(--bg2); border-top: 1px solid var(--light); }
-    .about-inner { display: grid; grid-template-columns: 1fr 1fr; gap: 8rem; align-items: start; }
-    .about-text p { font-size: 0.93rem; line-height: 1.9; color: var(--gray); font-weight: 400; margin-top: 1.5rem; }
-    .about-stats { display: grid; grid-template-columns: 1fr 1fr; gap: 1px; background: var(--light); border: 1px solid var(--light); }
-    .stat { background: var(--bg2); padding: 2.5rem 2rem; }
-    .stat-num { font-family: 'Libre Baskerville', serif; font-size: 2.8rem; font-weight: 700; color: var(--black); line-height: 1; margin-bottom: 0.4rem; }
-    .stat-label { font-size: 0.78rem; color: var(--gray); letter-spacing: 0.04em; }
-
-    /* VETLING-STIL EDITORIAL SEKTIONER */
-    .editorial { border-top: 1px solid var(--light); overflow: hidden; }
-    .editorial-inner {
-      display: grid; grid-template-columns: 1fr 1fr;
-      width: 100%; align-items: center;
-    }
-    .editorial-text {
-      padding: 6rem 5rem 6rem 4rem;
-      display: flex; flex-direction: column; justify-content: center;
-    }
-    .editorial-text.right { padding: 6rem 4rem 6rem 5rem; }
-    .editorial-text.left  { padding: 6rem 5rem 6rem 4rem; }
-    .editorial-category {
-      font-size: 0.7rem; letter-spacing: 0.22em; text-transform: uppercase;
-      color: var(--gray); margin-bottom: 1.4rem; display: block;
-    }
-    .editorial-title {
-      font-family: 'Libre Baskerville', serif;
-      font-size: clamp(1.8rem, 3vw, 2.6rem); font-weight: 700;
-      line-height: 1.15; color: var(--black); margin-bottom: 1.8rem;
-    }
-    .editorial-body { font-size: 0.92rem; line-height: 1.95; color: var(--gray); font-weight: 400; }
-    .editorial-body p + p { margin-top: 1.2rem; }
-    .editorial-body a { color: var(--black); text-decoration: underline; text-underline-offset: 3px; }
-    .editorial-img {
-      background: transparent;
-      display: flex; align-items: center; justify-content: center;
-      position: relative; padding: 2.5rem;
-      overflow: hidden;
-    }
-    .editorial-img img {
-      width: 100%; height: 360px;
-      object-fit: cover; display: block;
-      border-radius: 20px;
-      box-shadow: 0 8px 32px rgba(42,33,24,0.12);
-      will-change: transform;
-      transform: scale(1.08) translateY(0px);
-    }
-    .editorial-img img:hover {
-      box-shadow: 0 20px 60px rgba(42,33,24,0.24);
-    }
-    .editorial-bullets {
-      margin-top: 2rem; list-style: none;
-      display: flex; flex-wrap: wrap; gap: 0.5rem 2rem;
-    }
-    .editorial-bullets li {
-      font-size: 0.82rem; color: var(--gray);
-      display: flex; align-items: center; gap: 0.5rem;
-    }
-    .editorial-bullets li::before { content: '★'; font-size: 0.5rem; color: #9E7A4A; }
-
-    /* MATERIALER */
-    .materials { background: var(--bg); border-top: 1px solid var(--light); }
-    .materials-inner { display: grid; grid-template-columns: 1fr 2fr; gap: 8rem; align-items: center; }
-    .materials-grid { display: flex; gap: 0.5rem; flex-wrap: wrap; }
-    .material-tag { background: var(--bg2); border: 1px solid var(--light); padding: 0.5rem 1rem; font-size: 0.8rem; color: var(--gray); }
-
-    /* PROCES */
-    .process { background: var(--bg2); border-top: 1px solid var(--light); }
-    .process-inner { display: grid; grid-template-columns: 1fr 2fr; gap: 8rem; align-items: start; }
-    .process-steps { display: grid; grid-template-columns: 1fr 1fr; gap: 3rem 4rem; }
-    .step-num { font-size: 0.75rem; color: var(--gray); letter-spacing: 0.1em; margin-bottom: 0.8rem; display: block; }
-    .step-content h4 { font-family: 'Libre Baskerville', serif; font-size: 1rem; font-weight: 700; color: var(--black); margin-bottom: 0.5rem; }
-    .step-content p { font-size: 0.87rem; line-height: 1.8; color: var(--gray); font-weight: 400; }
-
-    /* PRISBEREGNER */
-    .prisberegner { background: var(--bg); border-top: 1px solid var(--light); }
-    .calc-inner { max-width: 900px; margin: 4rem 0 0; border: 1px solid var(--light); }
-    .calc-tabs { display: flex; border-bottom: 1px solid var(--light); }
-    .calc-tab { flex: 1; padding: 1rem; text-align: center; font-size: 0.78rem; font-weight: 400; letter-spacing: 0.08em; text-transform: uppercase; cursor: pointer; border: none; background: transparent; color: var(--gray); font-family: 'Outfit', sans-serif; border-bottom: 2px solid transparent; transition: color 0.15s, border-color 0.15s; }
-    .calc-tab.active { color: var(--black); border-bottom-color: var(--black); }
-    .calc-body { display: grid; grid-template-columns: 1fr 1fr; }
-    .calc-sliders { padding: 2.5rem; border-right: 1px solid var(--light); }
-    .calc-result { padding: 2.5rem; background: var(--bg2); }
-    .c-slider-row { margin-bottom: 2rem; }
-    .c-slider-top { display: flex; justify-content: space-between; align-items: baseline; margin-bottom: 0.6rem; }
-    .c-slider-label { font-size: 0.82rem; color: var(--black); }
-    .c-slider-val { font-size: 0.82rem; font-weight: 500; color: var(--black); }
-    .c-slider-sub { font-size: 0.72rem; color: var(--gray); margin-top: 0.4rem; }
-    .c-range { -webkit-appearance: none; appearance: none; width: 100%; height: 1px; background: var(--light); outline: none; cursor: pointer; }
-    .c-range::-webkit-slider-thumb { -webkit-appearance: none; appearance: none; width: 16px; height: 16px; background: var(--black); cursor: pointer; border-radius: 50%; }
-    .c-tag-row { display: flex; gap: 5px; flex-wrap: wrap; margin-top: 0.6rem; }
-    .c-tag { font-size: 0.7rem; padding: 3px 9px; background: var(--bg); color: var(--gray); border: 1px solid var(--light); transition: all 0.15s; cursor: default; }
-    .c-tag.active { background: var(--black); color: white; border-color: var(--black); }
-    .result-label-sm { font-size: 0.7rem; letter-spacing: 0.14em; text-transform: uppercase; color: var(--gray); margin-bottom: 0.4rem; display: block; }
-    .result-total { font-family: 'Libre Baskerville', serif; font-size: 2.5rem; font-weight: 700; color: var(--black); line-height: 1; margin-bottom: 0.3rem; }
-    .result-sub-row { display: flex; gap: 2rem; margin-top: 1.5rem; margin-bottom: 2rem; }
-    .result-sub-val { font-size: 1rem; font-weight: 500; color: var(--black); }
-    .result-divider { border: none; border-top: 1px solid var(--light); margin: 1.5rem 0; }
-    .breakdown-row-c { display: flex; justify-content: space-between; font-size: 0.79rem; padding: 0.5rem 0; border-bottom: 1px solid var(--light); color: var(--gray); }
-    .breakdown-row-c:last-child { border-bottom: none; color: var(--black); font-weight: 500; }
-    .calc-note { font-size: 0.72rem; color: var(--gray); opacity: 0.7; line-height: 1.7; margin-top: 1.5rem; }
-    .calc-cta { display: block; margin-top: 1.5rem; text-align: center; background: var(--black); color: white; padding: 0.85rem; text-decoration: none; font-size: 0.82rem; font-weight: 500; letter-spacing: 0.04em; transition: background 0.2s, color 0.2s; }
-    .calc-cta:hover { background: var(--green); color: white; }
-
-
-    /* GALLERI */
-    .gallery { background: var(--bg2); border-top: 1px solid var(--light); }
-    .gallery-filters { display: flex; gap: 0.5rem; flex-wrap: wrap; margin-top: 2.5rem; }
-    .gf-btn { background: transparent; border: 1px solid var(--light); color: var(--gray); padding: 0.5rem 1.2rem; font-family: 'Outfit', sans-serif; font-size: 0.78rem; letter-spacing: 0.06em; text-transform: uppercase; cursor: pointer; transition: all 0.2s; }
-    .gf-btn.active, .gf-btn:hover { background: var(--black); color: white; border-color: var(--black); }
-    .gallery-item { transition: opacity 0.3s, transform 0.3s; }
-    .gallery-item.hidden { display: none; }
-    .gallery-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; margin-top: 3rem; }
-    .gallery-item { position: relative; overflow: hidden; aspect-ratio: 4/3; cursor: pointer; }
-    .gallery-item img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform 0.4s ease; }
-    .gallery-item:hover img { transform: scale(1.04); }
-    .gallery-placeholder { aspect-ratio: 4/3; background: var(--bg); border: 1px dashed var(--light); display: flex; align-items: center; justify-content: center; }
-    .gallery-placeholder span { font-size: 0.78rem; color: var(--light); letter-spacing: 0.1em; text-transform: uppercase; }
-
-    /* LIGHTBOX */
-    .lightbox { display: none; position: fixed; inset: 0; background: rgba(0,0,0,0.9); z-index: 999; align-items: center; justify-content: center; }
-    .lightbox.active { display: flex; }
-    .lightbox img { max-width: 90vw; max-height: 90vh; object-fit: contain; }
-    .lightbox-close { position: absolute; top: 1.5rem; right: 2rem; font-size: 2rem; color: white; cursor: pointer; line-height: 1; background: none; border: none; }
-    .lightbox-prev, .lightbox-next { position: absolute; top: 50%; transform: translateY(-50%); background: none; border: none; color: white; font-size: 2.5rem; cursor: pointer; padding: 1rem; }
-    .lightbox-prev { left: 1rem; }
-    .lightbox-next { right: 1rem; }
-
-    /* KONTAKT */
-    .contact { background: var(--bg2); border-top: 1px solid var(--light); }
-    .contact-inner { display: grid; grid-template-columns: 1fr 1fr; gap: 8rem; align-items: start; }
-    .contact-details { margin-top: 2.5rem; display: flex; flex-direction: column; }
-    .contact-item { padding: 1.2rem 0; border-bottom: 1px solid var(--light); }
-    .contact-item:last-child { border-bottom: none; }
-    .contact-item-label { font-size: 0.7rem; letter-spacing: 0.14em; text-transform: uppercase; color: var(--gray); margin-bottom: 0.3rem; }
-    .contact-item-val { font-size: 0.93rem; color: var(--black); }
-    .contact-item-val a { color: inherit; text-decoration: none; }
-    .contact-item-val a:hover { color: var(--green); }
-    .contact-form { display: flex; flex-direction: column; gap: 0; margin-top: 2.5rem; border-top: 1px solid var(--light); }
-    .contact-form input, .contact-form textarea, .contact-form select { background: transparent; border: none; border-bottom: 1px solid var(--light); color: var(--black); padding: 1rem 0; font-family: 'Outfit', sans-serif; font-size: 0.9rem; outline: none; width: 100%; transition: border-color 0.2s; appearance: none; -webkit-appearance: none; }
-    .contact-form select { background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1l5 5 5-5' stroke='%234A3F35' stroke-width='1.5' fill='none' stroke-linecap='round'/%3E%3C/svg%3E"); background-repeat: no-repeat; background-position: right 0 center; padding-right: 1.5rem; cursor: pointer; }
-    .contact-form .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 2rem; }
-    .contact-form .form-row input { border-bottom: 1px solid var(--light); }
-    .contact-form input:focus, .contact-form textarea:focus, .contact-form select:focus { border-bottom-color: var(--black); }
-    .contact-form textarea { resize: none; min-height: 120px; }
-    .contact-form .btn-primary { align-self: flex-start; margin-top: 2rem; }
-
-    /* FOOTER */
-    footer { background: var(--black); padding: 2.5rem 4rem; display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 1rem; }
-    .footer-logo { font-family: 'Libre Baskerville', serif; font-size: 0.95rem; color: white; }
-    footer p { font-size: 0.78rem; color: rgba(255,255,255,0.3); }
-
-    /* REVEAL */
-    .reveal { opacity: 0; transform: translateY(24px); transition: opacity 0.7s ease, transform 0.7s ease; }
-    .reveal.visible { opacity: 1; transform: none; }
-
-    @keyframes fadeUp { from { opacity: 0; transform: translateY(20px); } to { opacity: 1; transform: translateY(0); } }
-
-    @media (max-width: 900px) {
-      .carousel-track .service-card { flex: 0 0 calc((100% - 1.5rem) / 2); }
-
-      /* NAV */
-      nav { padding: 1rem 1.5rem; }
-      .nav-links, .nav-cta { display: none; }
-      .nav-hamburger { display: flex; }
-
-      /* HERO */
-      .hero { padding: 7rem 1.5rem 4rem; min-height: 100svh; text-align: center; }
-      .hero h1 { font-size: clamp(2rem, 8vw, 3rem); }
-      .hero p { font-size: 0.9rem; max-width: 100%; margin: 1.2rem auto 2rem; }
-      .hero-badge { font-size: 0.65rem; }
-      .hero-ctas { flex-direction: column; align-items: center; gap: 0.8rem; }
-      .hero-ctas a { width: 100%; max-width: 280px; text-align: center; }
-      .hero-pills { justify-content: center; gap: 0.5rem; }
-      .hero-pill { font-size: 0.65rem; }
-      .hero::after { left: 1.5rem; right: 1.5rem; }
-
-      /* SECTIONS */
-      .section { padding: 4rem 1.5rem; }
-      .section-title { font-size: clamp(1.5rem, 6vw, 2rem); }
-      .section-sub { max-width: 100%; font-size: 0.9rem; }
-
-      /* SERVICES */
-      .services-grid { grid-template-columns: 1fr; gap: 1rem; }
-      .services-header { flex-direction: column; align-items: flex-start; gap: 1rem; }
-
-      /* EDITORIAL */
-      .editorial { overflow: hidden; }
-      .editorial-inner { grid-template-columns: 1fr; gap: 0; }
-      .editorial-text, .editorial-text.right, .editorial-text.left { padding: 2.5rem 1.5rem; order: 2; }
-      .editorial-img { padding: 0; order: 1; }
-      .editorial-img img { border-radius: 0; height: 240px; width: 100%; }
-      .editorial-title { font-size: clamp(1.4rem, 5.5vw, 2rem); margin-bottom: 1.2rem; }
-      .editorial-bullets { gap: 0.4rem 1.2rem; }
-      .material-tag { font-size: 0.75rem; }
-
-      /* PRISBEREGNER */
-      .calc-inner { margin: 2rem 0 0; }
-      .calc-body { grid-template-columns: 1fr; }
-      .calc-sliders { border-right: none; border-bottom: 1px solid var(--light); padding: 1.5rem; }
-      .calc-result { padding: 1.5rem; }
-      .result-total { font-size: 2rem; }
-      .c-slider-row { margin-bottom: 1.5rem; }
-
-      /* KONTAKT */
-      .contact-inner { grid-template-columns: 1fr; gap: 3rem; }
-      .contact-form { margin-top: 0; }
-      .contact-form .form-row { grid-template-columns: 1fr; gap: 0; }
-      .contact-form .btn-primary { width: 100%; text-align: center; }
-
-      /* GALLERI */
-      .gallery-grid { grid-template-columns: repeat(2, 1fr); gap: 0.6rem; margin-top: 2rem; }
-
-      /* FOOTER */
-      footer { padding: 2rem 1.5rem; flex-direction: column; text-align: center; gap: 0.5rem; }
-    }
-
-    @media (max-width: 480px) {
-      .hero { padding: 6rem 1.2rem 3.5rem; }
-      .section { padding: 3.5rem 1.2rem; }
-      .service-card { padding: 1.8rem 1.5rem; }
-      .carousel-track .service-card { flex: 0 0 100%; }
-      .carousel-btn { width: 36px; height: 36px; font-size: 0.9rem; }
-      nav { padding: 0.9rem 1.2rem; }
-    }
-  </style>
+  <link rel="stylesheet" href="css/style.css?v=20261217"/>
 </head>
 <body>
 
-  <nav>
-    <a href="#" class="nav-logo"><img src="images/logo.webp" alt="Tømrer Nikolaj Høyer" class="nav-logo-img"/></a>
-    <ul class="nav-links">
-      <li><a href="#ydelser">Ydelser</a></li>
-      <li><a href="#om">Om</a></li>
-      <li><a href="#prisberegner">Prisberegner</a></li>
-      <li><a href="#galleri">Galleri</a></li>
-    </ul>
+  <header class="nav">
+    <a href="#top" class="nav-logo" aria-label="Tømrer Nikolaj Høyer, til forsiden"><img src="images/logo-nav.webp" alt="Tømrer Nikolaj Høyer" class="nav-logo-img" width="433" height="240"/></a>
+    <nav aria-label="Hovedmenu">
+      <ul class="nav-links">
+        <li><a href="#ydelser">Ydelser</a></li>
+        <li><a href="#om">Om</a></li>
+        <li><a href="#prisberegner">Prisberegner</a></li>
+        <li><a href="#galleri">Galleri</a></li>
+      </ul>
+    </nav>
     <a href="#kontakt" class="nav-cta">Kontakt</a>
-    <button class="nav-hamburger" id="hamburger" aria-label="Menu" onclick="toggleMobileMenu()">
+    <button type="button" class="nav-toggle" id="nav-toggle" aria-label="Åbn menu" aria-expanded="false" aria-controls="mobile-menu">
       <span></span><span></span><span></span>
     </button>
-  </nav>
-  <div class="nav-mobile" id="mobileMenu">
-    <a href="#ydelser" onclick="closeMobileMenu()">Ydelser</a>
-    <a href="#om" onclick="closeMobileMenu()">Om</a>
-    <a href="#prisberegner" onclick="closeMobileMenu()">Prisberegner</a>
-    <a href="#galleri" onclick="closeMobileMenu()">Galleri</a>
-    <a href="#kontakt" class="nav-cta" onclick="closeMobileMenu()">Kontakt</a>
+  </header>
+  <div class="nav-mobile" id="mobile-menu">
+    <a href="#ydelser">Ydelser</a>
+    <a href="#om">Om</a>
+    <a href="#prisberegner">Prisberegner</a>
+    <a href="#galleri">Galleri</a>
+    <a href="#kontakt" class="nav-cta">Kontakt</a>
   </div>
 
+  <main id="top">
   <section class="hero">
     <div>
-      <span class="hero-badge">Tømrermester · Nordsjælland</span>
+      <span class="hero-kicker">Tømrermester i Nordsjælland</span>
       <h1>
         <span class="hero-title-main">Din lokale tømrer</span>
         <span class="hero-title-sub">– kvalitet ned til mindste detalje</span>
       </h1>
       <p>Nikolaj Høyer er tømrermester med alsidigt speciale inden for faget.</p>
       <div class="hero-ctas">
-        <a href="#kontakt" class="btn-primary">Få et gratis tilbud</a>
-        <a href="#ydelser" class="btn-ghost">Se ydelser</a>
+        <a href="#kontakt" class="btn">Få et gratis tilbud</a>
+        <a href="#ydelser" class="btn btn-light">Se ydelser</a>
       </div>
-      <div class="hero-pills">
-        <span class="hero-pill">Terrasser</span>
-        <span class="hero-pill">Hegn</span>
-        <span class="hero-pill">Nordsjælland</span>
-        <span class="hero-pill">Gratis besigtigelse</span>
-      </div>
+      <p class="hero-facts">Terrasser · Hegn · Hele Nordsjælland · Gratis besigtigelse</p>
     </div>
   </section>
 
-  <section class="section services" id="ydelser">
+  <section class="section" id="ydelser">
     <div class="services-header reveal">
-      <div>
-        <span class="section-label">Hvad jeg laver</span>
-        <h2 class="section-title">Specialiseret i det udendørs</h2>
-      </div>
-      <p class="section-sub">Solidt håndværk på tværs af alle ydelser – udendørs som indendørs.</p>
+      <h2 class="section-title">Hvad jeg laver</h2>
+      <p class="section-sub">Solidt håndværk på tværs af alle ydelser, udendørs som indendørs.</p>
     </div>
-    <div class="services-carousel reveal">
-      <button class="carousel-btn carousel-prev" id="svc-prev" onclick="svcCarousel(-1)" aria-label="Forrige" disabled>&#8592;</button>
+    <div class="carousel reveal">
+      <button type="button" class="carousel-btn" id="svc-prev" aria-label="Forrige ydelse" disabled>&#8592;</button>
       <div class="carousel-viewport">
         <div class="carousel-track" id="svc-track">
-          <div class="service-card">
-            <h3>Terrasser & Hegn</h3>
-            <p>Forlæng dit hjem udendørs med en velbygget terrasse eller et hegn der passer til ejendommens udtryk. Fra simpel firkant til hævet dæk med gelænder og låge.</p>
+          <article class="service-card">
+            <h3>Terrasser og hegn</h3>
+            <p>Forlæng dit hjem udendørs med en velbygget terrasse eller et hegn, der passer til ejendommens udtryk. Fra simpel firkant til hævet dæk med gelænder og låge.</p>
             <ul>
               <li>Nyt terrassedæk fra bunden</li>
-              <li>Hævet terrasse & repos</li>
-              <li>Plankeværk & lamelværk</li>
-              <li>Porte & låger</li>
-              <li>Vindhegn & afskærmning</li>
+              <li>Hævet terrasse og repos</li>
+              <li>Plankeværk og lamelhegn</li>
+              <li>Porte og låger</li>
+              <li>Vindhegn og afskærmning</li>
             </ul>
-          </div>
-          <div class="service-card">
-            <h3>Carporte, Skure & Udestuer</h3>
-            <p>Skræddersyede konstruktioner der giver ekstra plads og funktionalitet – fra den praktiske carport til den hyggelige udestue.</p>
+          </article>
+          <article class="service-card">
+            <h3>Carporte, skure og udestuer</h3>
+            <p>Skræddersyede konstruktioner, der giver ekstra plads og funktionalitet. Fra den praktiske carport til den hyggelige udestue.</p>
             <ul>
               <li>Carporte i træ</li>
               <li>Haveskure og redskabsrum</li>
               <li>Udestuer og overdækninger</li>
               <li>Pergola og terrasseoverdækning</li>
             </ul>
-          </div>
-          <div class="service-card">
-            <h3>Renovering & Vedligehold</h3>
-            <p>Vedligeholdelse forlænger levetiden markant. Rådne brædder, slidt terrassedæk eller et hegn der trænger til opmærksomhed – jeg klarer det.</p>
+          </article>
+          <article class="service-card">
+            <h3>Renovering og vedligehold</h3>
+            <p>Vedligehold forlænger levetiden markant. Rådne brædder, slidt terrassedæk eller et hegn, der trænger til opmærksomhed. Jeg klarer det.</p>
             <ul>
               <li>Udskiftning af rådne brædder</li>
-              <li>Terrassebehandling & oliering</li>
-              <li>Hegnreparation</li>
+              <li>Terrassebehandling og oliering</li>
+              <li>Hegnsreparation</li>
               <li>Generel tømrerreparation</li>
             </ul>
-          </div>
-          <div class="service-card">
-            <h3>Døre, Vinduer & Facade</h3>
+          </article>
+          <article class="service-card">
+            <h3>Døre, vinduer og facade</h3>
             <p>Korrekt montering sikrer tæthed, isolering og et pænt udtryk. Jeg skifter og monterer døre, vinduer og facadebeklædning med præcision.</p>
             <ul>
               <li>Udskiftning af hoveddøre</li>
               <li>Vinduesudskiftning</li>
-              <li>Facadebrædder & beklædning</li>
-              <li>Tætning & fugt­sikring</li>
+              <li>Facadebrædder og beklædning</li>
+              <li>Tætning og fugtsikring</li>
             </ul>
-          </div>
-          <div class="service-card">
-            <h3>Specialopgaver & Indendørs</h3>
-            <p>Indvendigt tømrerarbejde der løfter boligens udtryk – fra hylder og garderober til trapper og skræddersyet indretning.</p>
+          </article>
+          <article class="service-card">
+            <h3>Specialopgaver og indendørs</h3>
+            <p>Indvendigt tømrerarbejde, der løfter boligens udtryk. Fra hylder og garderober til trapper og skræddersyet indretning.</p>
             <ul>
-              <li>Hylder, skabe & garderober</li>
-              <li>Trapper & gelændere</li>
-              <li>Gulve & lister</li>
+              <li>Hylder, skabe og garderober</li>
+              <li>Trapper og gelændere</li>
+              <li>Gulve og lister</li>
               <li>Specialbyggeri efter mål</li>
             </ul>
-          </div>
+          </article>
         </div>
       </div>
-      <button class="carousel-btn carousel-next" id="svc-next" onclick="svcCarousel(1)" aria-label="Næste">&#8594;</button>
+      <button type="button" class="carousel-btn" id="svc-next" aria-label="Næste ydelse">&#8594;</button>
     </div>
   </section>
 
-  <!-- HÅNDVÆRK -->
   <section class="editorial" id="om">
     <div class="editorial-inner">
-      <div class="editorial-text left reveal">
-        <span class="editorial-category">Specialiseret tømrer</span>
+      <div class="editorial-text reveal">
         <h2 class="editorial-title">Tømrerarbejde med fokus på det udendørs</h2>
         <div class="editorial-body">
-          <p>Nikolaj Høyer er tømrermester med speciale i terrasser og hegn. Arbejdet bygger på solidt håndværk, høj kvalitet og æstetik – udført med omhu og øje for detaljen.</p>
-          <p>Gennem tæt dialog med kunden sikres løsninger, der respekterer både ejendommen og helheden. Ingen løse vikarer – du ved altid hvem der møder op.</p>
+          <p>Nikolaj Høyer er tømrermester med speciale i terrasser og hegn. Arbejdet bygger på solidt håndværk, høj kvalitet og æstetik, udført med omhu og øje for detaljen.</p>
+          <p>Gennem tæt dialog med kunden sikres løsninger, der respekterer både ejendommen og helheden. Ingen løse vikarer. Du ved altid, hvem der møder op.</p>
         </div>
-        <ul class="editorial-bullets">
-          <li>Håndværk</li>
-          <li>Kvalitet</li>
-          <li>Æstetik</li>
-          <li>Dialog</li>
-        </ul>
-        <p style="margin-top:2.5rem"><a href="#kontakt" class="btn-primary">Kontakt</a></p>
+        <a href="#kontakt" class="btn">Kontakt Nikolaj</a>
       </div>
       <div class="editorial-img reveal">
-        <img src="images/editorial-1.jpeg" alt="Tømrerarbejde af Nikolaj Høyer">
+        <img src="images/editorial-1.webp" loading="lazy" width="675" height="900" alt="Nyt træhegn og terrasse bygget af tømrermester Nikolaj Høyer i Nordsjælland">
       </div>
     </div>
   </section>
 
-  <!-- KVALITET -->
-  <section class="editorial">
+  <section class="editorial section-alt">
     <div class="editorial-inner">
       <div class="editorial-img reveal">
-        <img src="images/galleri/hegn6.webp" loading="lazy" alt="Hvidt gelænder med diamantmønster på træterrasse – Nikolaj Høyer tømrer" style="object-position: center bottom;">
+        <img src="images/galleri/hegn6.webp" loading="lazy" width="1050" height="1400" alt="Hvidt gelænder med diamantmønster på træterrasse, bygget af Nikolaj Høyer" style="object-position: center bottom;">
       </div>
-      <div class="editorial-text right reveal">
-        <span class="editorial-category">Materialer & holdbarhed</span>
+      <div class="editorial-text reveal">
         <h2 class="editorial-title">Bygget til at holde.</h2>
         <div class="editorial-body">
-          <p>Kvalitet er et grundlæggende princip i alt, hvad Nikolaj laver. Hvert projekt udføres med fokus på korrekt opbygning, præcise samlinger og materialer, der holder – både teknisk og æstetisk.</p>
-          <p>Der gås ikke på kompromis. Uanset opgavens størrelse er ambitionen den samme: at levere tømrerarbejde med højt finish og lang levetid.</p>
+          <p>Kvalitet er et grundlæggende princip i alt, hvad Nikolaj laver. Hvert projekt udføres med fokus på korrekt opbygning, præcise samlinger og materialer, der holder både teknisk og æstetisk.</p>
+          <p>Der gås ikke på kompromis. Uanset opgavens størrelse er ambitionen den samme: tømrerarbejde med flot finish og lang levetid.</p>
         </div>
-        <p style="margin-top:2.5rem"><a href="#kontakt" class="btn-primary">Få et tilbud</a></p>
+        <a href="#kontakt" class="btn">Få et tilbud</a>
       </div>
     </div>
   </section>
 
-  <!-- ÆSTETIK -->
   <section class="editorial">
     <div class="editorial-inner">
-      <div class="editorial-text left reveal">
-        <span class="editorial-category">Finish & udseende</span>
+      <div class="editorial-text reveal">
         <h2 class="editorial-title">Respekt for detaljer og omgivelser</h2>
         <div class="editorial-body">
-          <p>Æstetik spiller en afgørende rolle. Terrasser og hegn udføres med respekt for ejendommens udtryk, materialer og proportioner – så det færdige resultat fremstår naturligt og gennemført.</p>
+          <p>Æstetik spiller en afgørende rolle. Terrasser og hegn udføres med respekt for ejendommens udtryk, materialer og proportioner, så resultatet fremstår naturligt og gennemført.</p>
           <p>Det handler om detaljer, sammenhænge og finish. Nikolaj sikrer, at løsningen understøtter husets udtryk frem for at overdøve det.</p>
         </div>
-
       </div>
       <div class="editorial-img reveal">
-        <img src="images/galleri/indendørs10.webp" loading="lazy" alt="Skræddersyet indbygget garderobe med fyldingslåger – indvendigt tømrerarbejde af Nikolaj Høyer" style="object-position: center 70%;">
+        <img src="images/galleri/indendørs10.webp" loading="lazy" width="1050" height="1400" alt="Skræddersyet indbygget garderobe med fyldingslåger, indvendigt tømrerarbejde af Nikolaj Høyer" style="object-position: center 70%;">
       </div>
     </div>
   </section>
 
-  <!-- DIALOG -->
-  <section class="editorial">
+  <section class="editorial section-alt">
     <div class="editorial-inner">
       <div class="editorial-img reveal">
-        <img src="images/galleri/hegn14.webp" loading="lazy" alt="Flot havehegn i træ udført af tømrermester Nikolaj Høyer">
+        <img src="images/galleri/hegn14.webp" loading="lazy" width="1050" height="1400" alt="Havehegn i træ udført af tømrermester Nikolaj Høyer">
       </div>
-      <div class="editorial-text right reveal">
-        <span class="editorial-category">Fra idé til aflevering</span>
+      <div class="editorial-text reveal">
         <h2 class="editorial-title">Et tæt samarbejde hele vejen</h2>
         <div class="editorial-body">
-          <p>Godt håndværk starter med god dialog. Nikolaj prioriterer et tæt samarbejde med kunden gennem hele processen – fra første besigtigelse til afleveringen.</p>
+          <p>Godt håndværk starter med god dialog. Nikolaj prioriterer et tæt samarbejde med kunden gennem hele processen, fra første besigtigelse til aflevering.</p>
           <p>Der tages tid til at forstå ønsker og behov, og alle beslutninger træffes på et oplyst grundlag. Det skaber ro i processen og et resultat, der lever op til forventningerne.</p>
         </div>
-        <p style="margin-top:2.5rem"><a href="#kontakt" class="btn-primary">Start en dialog</a></p>
+        <a href="#kontakt" class="btn">Start en dialog</a>
       </div>
     </div>
   </section>
 
-  <section class="section prisberegner" id="prisberegner">
+  <section class="section" id="prisberegner">
     <div class="reveal">
-      <span class="section-label">Hvad koster det?</span>
-      <h2 class="section-title">Prisberegner</h2>
-      <p class="section-sub">Justér faktorerne og få et øjeblikkeligt estimat. Endeligt tilbud gives altid efter gratis besigtigelse.</p>
+      <h2 class="section-title">Hvad koster det?</h2>
+      <p class="section-sub">Justér faktorerne og få et vejledende estimat. Det endelige tilbud gives altid efter gratis besigtigelse.</p>
     </div>
-    <div class="calc-inner reveal">
-      <div class="calc-tabs">
-        <button class="calc-tab active" onclick="calcSetType('terrasse')">Terrasse</button>
-        <button class="calc-tab" onclick="calcSetType('hegn')">Hegn</button>
+    <div class="calc reveal">
+      <div class="calc-tabs" role="tablist">
+        <button type="button" class="calc-tab active" role="tab" aria-selected="true" data-type="terrasse">Terrasse</button>
+        <button type="button" class="calc-tab" role="tab" aria-selected="false" data-type="hegn">Hegn</button>
       </div>
       <div class="calc-body">
         <div class="calc-sliders">
-          <div id="c-terrasse-sliders">
-            <div class="c-slider-row">
-              <div class="c-slider-top"><span class="c-slider-label">Areal</span><span class="c-slider-val" id="c-areal-out">30 m²</span></div>
-              <input type="range" class="c-range" id="c-areal" min="5" max="100" step="1" value="30" oninput="calcUpdate()">
-              <div class="c-slider-sub">Terrassens samlede flade</div>
+          <div id="c-terrasse">
+            <div class="c-row">
+              <label class="c-top" for="c-areal"><span>Areal</span><span class="c-val" id="c-areal-out">30 m²</span></label>
+              <input type="range" class="c-range" id="c-areal" min="5" max="100" step="1" value="30">
+              <div class="c-sub">Terrassens samlede flade</div>
             </div>
-            <div class="c-slider-row">
-              <div class="c-slider-top"><span class="c-slider-label">Træsort</span><span class="c-slider-val" id="c-traesort-out">Trykimprægneret fyr</span></div>
-              <input type="range" class="c-range" id="c-traesort" min="0" max="4" step="1" value="0" oninput="calcUpdate()">
-              <div class="c-tag-row" id="c-traetags"><span class="c-tag active">Trykimp. fyr</span><span class="c-tag">Thermofyr</span><span class="c-tag">Jatoba</span><span class="c-tag">Cumaru</span><span class="c-tag">Ipé</span></div>
+            <div class="c-row">
+              <label class="c-top" for="c-traesort"><span>Træsort</span><span class="c-val" id="c-traesort-out">Trykimprægneret fyr</span></label>
+              <input type="range" class="c-range" id="c-traesort" min="0" max="4" step="1" value="0">
+              <div class="c-tags" id="c-traetags"><span class="c-tag active">Trykimp. fyr</span><span class="c-tag">Thermofyr</span><span class="c-tag">Jatoba</span><span class="c-tag">Cumaru</span><span class="c-tag">Ipé</span></div>
             </div>
-            <div class="c-slider-row">
-              <div class="c-slider-top"><span class="c-slider-label">Kompleksitet</span><span class="c-slider-val" id="c-komplex-out">Standard</span></div>
-              <input type="range" class="c-range" id="c-komplex" min="0" max="2" step="1" value="1" oninput="calcUpdate()">
-              <div class="c-slider-sub">Enkel firkant · Standard · Hævet / L-form</div>
+            <div class="c-row">
+              <label class="c-top" for="c-komplex"><span>Kompleksitet</span><span class="c-val" id="c-komplex-out">Standard</span></label>
+              <input type="range" class="c-range" id="c-komplex" min="0" max="2" step="1" value="1">
+              <div class="c-sub">Enkel firkant · Standard · Hævet eller L-form</div>
             </div>
-            <div class="c-slider-row">
-              <div class="c-slider-top"><span class="c-slider-label">Gelænder</span><span class="c-slider-val" id="c-gelaender-out">Nej</span></div>
-              <input type="range" class="c-range" id="c-gelaender" min="0" max="2" step="1" value="0" oninput="calcUpdate()">
-              <div class="c-slider-sub">Ingen · Enkelt side · Rundt gelænder</div>
+            <div class="c-row">
+              <label class="c-top" for="c-gelaender"><span>Gelænder</span><span class="c-val" id="c-gelaender-out">Nej</span></label>
+              <input type="range" class="c-range" id="c-gelaender" min="0" max="2" step="1" value="0">
+              <div class="c-sub">Ingen · Enkelt side · Hele vejen rundt</div>
             </div>
-            <div class="c-slider-row">
-              <div class="c-slider-top"><span class="c-slider-label">Nedrivning af gammel terrasse</span><span class="c-slider-val" id="c-nedrivning-out">Nej</span></div>
-              <input type="range" class="c-range" id="c-nedrivning" min="0" max="1" step="1" value="0" oninput="calcUpdate()">
-              <div class="c-slider-sub">Ingen · Eksisterende fjernes</div>
+            <div class="c-row">
+              <label class="c-top" for="c-nedrivning"><span>Nedrivning af gammel terrasse</span><span class="c-val" id="c-nedrivning-out">Nej</span></label>
+              <input type="range" class="c-range" id="c-nedrivning" min="0" max="1" step="1" value="0">
             </div>
           </div>
-          <div id="c-hegn-sliders" style="display:none">
-            <div class="c-slider-row">
-              <div class="c-slider-top"><span class="c-slider-label">Løbende meter</span><span class="c-slider-val" id="c-meter-out">20 m</span></div>
-              <input type="range" class="c-range" id="c-meter" min="2" max="80" step="1" value="20" oninput="calcUpdate()">
-              <div class="c-slider-sub">Samlet hegnslængde</div>
+          <div id="c-hegn" hidden>
+            <div class="c-row">
+              <label class="c-top" for="c-meter"><span>Løbende meter</span><span class="c-val" id="c-meter-out">20 m</span></label>
+              <input type="range" class="c-range" id="c-meter" min="2" max="80" step="1" value="20">
+              <div class="c-sub">Samlet hegnslængde</div>
             </div>
-            <div class="c-slider-row">
-              <div class="c-slider-top"><span class="c-slider-label">Hegnshøjde</span><span class="c-slider-val" id="c-hoejde-out">180 cm</span></div>
-              <input type="range" class="c-range" id="c-hoejde" min="120" max="220" step="20" value="180" oninput="calcUpdate()">
-              <div class="c-slider-sub">120 cm – 220 cm</div>
+            <div class="c-row">
+              <label class="c-top" for="c-hoejde"><span>Hegnshøjde</span><span class="c-val" id="c-hoejde-out">180 cm</span></label>
+              <input type="range" class="c-range" id="c-hoejde" min="120" max="220" step="20" value="180">
+              <div class="c-sub">120 cm til 220 cm</div>
             </div>
-            <div class="c-slider-row">
-              <div class="c-slider-top"><span class="c-slider-label">Hegntype</span><span class="c-slider-val" id="c-hegntype-out">Plankeværk</span></div>
-              <input type="range" class="c-range" id="c-hegntype" min="0" max="2" step="1" value="0" oninput="calcUpdate()">
-              <div class="c-tag-row" id="c-hegntags"><span class="c-tag active">Plankeværk</span><span class="c-tag">Lodret lamel</span><span class="c-tag">Vandret lamel</span></div>
+            <div class="c-row">
+              <label class="c-top" for="c-hegntype"><span>Hegnstype</span><span class="c-val" id="c-hegntype-out">Plankeværk</span></label>
+              <input type="range" class="c-range" id="c-hegntype" min="0" max="2" step="1" value="0">
+              <div class="c-tags" id="c-hegntags"><span class="c-tag active">Plankeværk</span><span class="c-tag">Lodret lamel</span><span class="c-tag">Vandret lamel</span></div>
             </div>
-            <div class="c-slider-row">
-              <div class="c-slider-top"><span class="c-slider-label">Låge</span><span class="c-slider-val" id="c-laage-out">Ingen</span></div>
-              <input type="range" class="c-range" id="c-laage" min="0" max="2" step="1" value="0" oninput="calcUpdate()">
-              <div class="c-slider-sub">Ingen · Enkelt låge · Dobbelt låge</div>
+            <div class="c-row">
+              <label class="c-top" for="c-laage"><span>Låge</span><span class="c-val" id="c-laage-out">Ingen</span></label>
+              <input type="range" class="c-range" id="c-laage" min="0" max="2" step="1" value="0">
+              <div class="c-sub">Ingen · Enkelt låge · Dobbelt låge</div>
             </div>
-            <div class="c-slider-row">
-              <div class="c-slider-top"><span class="c-slider-label">Nedtagning af gammelt hegn</span><span class="c-slider-val" id="c-gammel-out">Nej</span></div>
-              <input type="range" class="c-range" id="c-gammel" min="0" max="1" step="1" value="0" oninput="calcUpdate()">
-              <div class="c-slider-sub">Ingen · Eksisterende hegn fjernes</div>
+            <div class="c-row">
+              <label class="c-top" for="c-gammel"><span>Nedtagning af gammelt hegn</span><span class="c-val" id="c-gammel-out">Nej</span></label>
+              <input type="range" class="c-range" id="c-gammel" min="0" max="1" step="1" value="0">
             </div>
           </div>
         </div>
-        <div class="calc-result">
-          <span class="result-label-sm">Fra pris inkl. moms</span>
-          <div class="result-total" id="c-total">–</div>
-          <p class="calc-note" style="margin-top:1.5rem">Dette er en vejledende minimumspris. Den endelige pris afhænger af adgangsforhold, jordbund, valg af materialer og projektets kompleksitet. Kontakt os for et præcist og gratis tilbud.</p>
-          <a href="#kontakt" class="calc-cta">Få et gratis og præcist tilbud →</a>
-        <noscript>
-          <div style="margin-top:1rem;padding:1rem;background:#f5f5f5;font-size:0.82rem;line-height:1.9;color:#444">
-            <strong>Vejledende prisoversigt inkl. moms:</strong><br/>
-            <strong>Terrasse</strong><br/>
-            Trykimprægneret fyr: fra 650 kr./m² &nbsp;|&nbsp; Thermofyr: fra 950 kr./m²<br/>
-            Jatoba: fra 1.250 kr./m² &nbsp;|&nbsp; Cumaru: fra 1.300 kr./m² &nbsp;|&nbsp; Ipé: fra 1.600 kr./m²<br/>
-            <strong>Hegn</strong><br/>
-            Plankeværk: fra 350 kr./lbm &nbsp;|&nbsp; Lodret lamel: fra 450 kr./lbm &nbsp;|&nbsp; Vandret lamel: fra 550 kr./lbm<br/>
-            <em>Endeligt tilbud gives altid gratis efter besigtigelse.</em>
-          </div>
-        </noscript>
+        <div class="calc-result" aria-live="polite">
+          <span class="result-label">Vejledende fra-pris inkl. moms</span>
+          <div class="result-total" id="c-total">fra 56.500 kr.</div>
+          <p class="calc-note">Prisen er en vejledende minimumspris. Den endelige pris afhænger af adgangsforhold, jordbund, materialevalg og projektets kompleksitet.</p>
+          <a href="#kontakt" class="btn">Få et gratis og præcist tilbud</a>
+          <details class="price-list">
+            <summary>Se vejledende priser</summary>
+            <p>Terrasse inkl. materialer, montering og moms, enkel udformning pr. m²: trykimprægneret fyr fra 1.500 kr., thermofyr fra 1.900 kr., jatoba fra 2.250 kr., cumaru fra 2.300 kr. og ipé fra 2.700 kr.</p>
+            <p>Hegn inkl. moms: plankeværk i 180 cm fra ca. 725 kr. pr. løbende meter. Lamelhegn koster 10 til 15 % mere. Enkelt låge fra 4.000 kr.</p>
+          </details>
         </div>
       </div>
     </div>
   </section>
 
-
-  <section class="section gallery" id="galleri">
+  <section class="section section-alt" id="galleri">
     <div class="reveal">
-      <span class="section-label">Tidligere projekter</span>
-      <h2 class="section-title">Se hvad vi har bygget</h2>
-      <p class="section-sub">Et udvalg af vores arbejde – terrasser, hegn og tømrerarbejde udført i Nordsjælland.</p>
+      <h2 class="section-title">Tidligere projekter</h2>
+      <p class="section-sub">Et udvalg af terrasser, hegn og tømrerarbejde udført i Nordsjælland.</p>
     </div>
-    <div class="gallery-filters reveal">
-      <button class="gf-btn active" onclick="filterGallery('alle', this)">Alle</button>
-      <button class="gf-btn" onclick="filterGallery('terrasse', this)">Terrasser</button>
-      <button class="gf-btn" onclick="filterGallery('hegn', this)">Hegn &amp; låger</button>
-      <button class="gf-btn" onclick="filterGallery('indvendigt', this)">Indvendigt arbejde</button>
-      <button class="gf-btn" onclick="filterGallery('ovrige', this)">Øvrige projekter</button>
+    <div class="gallery-filters">
+      <button type="button" class="gf-btn active" data-filter="alle" aria-pressed="true">Alle</button>
+      <button type="button" class="gf-btn" data-filter="terrasse" aria-pressed="false">Terrasser</button>
+      <button type="button" class="gf-btn" data-filter="hegn" aria-pressed="false">Hegn og låger</button>
+      <button type="button" class="gf-btn" data-filter="indvendigt" aria-pressed="false">Indvendigt</button>
+      <button type="button" class="gf-btn" data-filter="ovrige" aria-pressed="false">Øvrige projekter</button>
     </div>
-    <div class="gallery-grid reveal">
-      <div class="gallery-item" data-cat="terrasse" onclick="openLightbox(this.querySelector('img'))">
-        <img src="images/galleri/terrasse1.webp" loading="lazy" alt="Træterrasse med trykimprægneret bræddegulv – tømrerarbejde i Nordsjælland"/>
-      </div>
-      <div class="gallery-item" data-cat="terrasse" onclick="openLightbox(this.querySelector('img'))">
-        <img src="images/galleri/terrasse2.webp" loading="lazy" alt="Trædæk med præcise afstandsholdere – udendørs tømrerprojekt af Nikolaj Høyer"/>
-      </div>
-      <div class="gallery-item" data-cat="terrasse" onclick="openLightbox(this.querySelector('img'))">
-        <img src="images/galleri/terrasse3.webp" loading="lazy" alt="Rumlig haveterrasse i naturligt træ – udført af tømrermester Nikolaj Høyer"/>
-      </div>
-      <div class="gallery-item" data-cat="terrasse" onclick="openLightbox(this.querySelector('img'))">
-        <img src="images/galleri/terrasse4.webp" loading="lazy" alt="Trædæk monteret op ad facade – terrasse i Nordsjælland af Nikolaj Høyer"/>
-      </div>
-      <div class="gallery-item" data-cat="terrasse" onclick="openLightbox(this.querySelector('img'))">
-        <img src="images/galleri/terrasse5.webp" loading="lazy" alt="Træterrasse med fine finish-detaljer – håndværk af tømrermester Nikolaj Høyer"/>
-      </div>
-      <div class="gallery-item" data-cat="terrasse" onclick="openLightbox(this.querySelector('img'))">
-        <img src="images/galleri/terrasse6.webp" loading="lazy" alt="Hævet træterrasse med solide undergurt – tømrermester Nordsjælland"/>
-      </div>
-      <div class="gallery-item" data-cat="terrasse" onclick="openLightbox(this.querySelector('img'))">
-        <img src="images/galleri/terrasse7.webp" loading="lazy" alt="Stor flad terrasse med tæt bræddegulv – udendørs tømrerarbejde i Nordsjælland"/>
-      </div>
-      <div class="gallery-item" data-cat="terrasse" onclick="openLightbox(this.querySelector('img'))">
-        <img src="images/galleri/terrasse8.webp" loading="lazy" alt="Terrasse med diagonalt bræddegulv – tømrerprojekt af Nikolaj Høyer"/>
-      </div>
-      <div class="gallery-item" data-cat="terrasse" onclick="openLightbox(this.querySelector('img'))">
-        <img src="images/galleri/terrasse10.webp" loading="lazy" alt="Træterrasse med naturlig træfarve – udendørs tømrerarbejde Nordsjælland"/>
-      </div>
-      <div class="gallery-item" data-cat="terrasse" onclick="openLightbox(this.querySelector('img'))">
-        <img src="images/galleri/terrasse11.webp" loading="lazy" alt="Ny træterrasse med præcis tilskæring – håndværksprojekt af Nikolaj Høyer"/>
-      </div>
-      <div class="gallery-item" data-cat="terrasse" onclick="openLightbox(this.querySelector('img'))">
-        <img src="images/galleri/terrasse12.webp" loading="lazy" alt="Haveterrasse i høj kvalitet – tømrermester Nikolaj Høyer Nordsjælland"/>
-      </div>
-      <div class="gallery-item" data-cat="terrasse" onclick="openLightbox(this.querySelector('img'))">
-        <img src="images/galleri/terrasse15.webp" loading="lazy" alt="Åben terrasse med bred udsigt – tømrerarbejde af Nikolaj Høyer"/>
-      </div>
-      <div class="gallery-item" data-cat="terrasse" onclick="openLightbox(this.querySelector('img'))">
-        <img src="images/galleri/terrasse16.webp" loading="lazy" alt="Lavt liggende terrasse langs hus – udendørs tømrerprojekt Nordsjælland"/>
-      </div>
-      <div class="gallery-item" data-cat="terrasse" onclick="openLightbox(this.querySelector('img'))">
-        <img src="images/galleri/terrasse18.webp" loading="lazy" alt="Terrasse med fin kant-afslutning – håndværk af Nikolaj Høyer tømrer"/>
-      </div>
-      <div class="gallery-item" data-cat="terrasse" onclick="openLightbox(this.querySelector('img'))">
-        <img src="images/galleri/terrasse19.webp" loading="lazy" alt="Fladt trædæk med nøjagtig bræddeopstilling – tømrerarbejde i Nordsjælland"/>
-      </div>
-      <div class="gallery-item" data-cat="terrasse" onclick="openLightbox(this.querySelector('img'))">
-        <img src="images/galleri/terrasse20.webp" loading="lazy" alt="Terrasse med symmetrisk bræddeopstilling – udendørs projekt af Nikolaj Høyer"/>
-      </div>
-      <div class="gallery-item" data-cat="terrasse" onclick="openLightbox(this.querySelector('img'))">
-        <img src="images/galleri/terrasse21.webp" loading="lazy" alt="Træterrasse med varmt tonede brædder – tømrermester Nordsjælland"/>
-      </div>
-      <div class="gallery-item" data-cat="terrasse" onclick="openLightbox(this.querySelector('img'))">
-        <img src="images/galleri/terrasse22.webp" loading="lazy" alt="Rummelig terrasse med nyt trædæk – håndværk af Nikolaj Høyer tømrer"/>
-      </div>
-      <div class="gallery-item" data-cat="terrasse" onclick="openLightbox(this.querySelector('img'))">
-        <img src="images/galleri/terrasse23.webp" loading="lazy" alt="Terrasse i hjørne med præcis vinkelskæring – tømrerprojekt Nordsjælland"/>
-      </div>
-      <div class="gallery-item" data-cat="terrasse" onclick="openLightbox(this.querySelector('img'))">
-        <img src="images/galleri/terrasse24.webp" loading="lazy" alt="Kompakt træterrasse foran hoveddør – udendørs tømrerarbejde af Nikolaj Høyer"/>
-      </div>
-      <div class="gallery-item" data-cat="terrasse" onclick="openLightbox(this.querySelector('img'))">
-        <img src="images/galleri/terrasse25.webp" loading="lazy" alt="Terrasse med fin overfladebehandling – tømrermester Nikolaj Høyer"/>
-      </div>
-      <div class="gallery-item" data-cat="terrasse" onclick="openLightbox(this.querySelector('img'))">
-        <img src="images/galleri/terrasse26.webp" loading="lazy" alt="Bred terrasse med god stabilitet – tømrerarbejde i Nordsjælland"/>
-      </div>
-      <div class="gallery-item" data-cat="terrasse" onclick="openLightbox(this.querySelector('img'))">
-        <img src="images/galleri/terrasse27.webp" loading="lazy" alt="Træterrasse med smuk afslutning og kvalitetsbrædder – Nikolaj Høyer"/>
-      </div>
-      <div class="gallery-item" data-cat="hegn" onclick="openLightbox(this.querySelector('img'))">
-        <img src="images/galleri/Hegn1.webp" loading="lazy" alt="Lodret plankeværk med ensartet afstand – tømrermester Nordsjælland"/>
-      </div>
-      <div class="gallery-item" data-cat="hegn" onclick="openLightbox(this.querySelector('img'))">
-        <img src="images/galleri/hegn2.webp" loading="lazy" alt="Trykimprægneret plankehegn langs ejendomsgrænse – tømrerprojekt af Nikolaj Høyer"/>
-      </div>
-      <div class="gallery-item" data-cat="hegn" onclick="openLightbox(this.querySelector('img'))">
-        <img src="images/galleri/hegn3.webp" loading="lazy" alt="Hegn med symmetrisk konstruktion og solid kvalitet – Nikolaj Høyer"/>
-      </div>
-      <div class="gallery-item" data-cat="hegn" onclick="openLightbox(this.querySelector('img'))">
-        <img src="images/galleri/hegn4.webp" loading="lazy" alt="Havehegn med låge – tømrerprojekt i Nordsjælland af Nikolaj Høyer"/>
-      </div>
-      <div class="gallery-item" data-cat="hegn" onclick="openLightbox(this.querySelector('img'))">
-        <img src="images/galleri/hegn5.webp" loading="lazy" alt="Nyt privatlivshegn i træ – udendørs tømrerarbejde af Nikolaj Høyer"/>
-      </div>
-      <div class="gallery-item" data-cat="hegn" onclick="openLightbox(this.querySelector('img'))">
-        <img src="images/galleri/hegn6.webp" loading="lazy" alt="Hvidt gelænder med diamantmønster – hegn og gelænder af Nikolaj Høyer"/>
-      </div>
-      <div class="gallery-item" data-cat="hegn" onclick="openLightbox(this.querySelector('img'))">
-        <img src="images/galleri/hegn7.webp" loading="lazy" alt="Massivt plankehegn mod nabo – tømrerprojekt i Nordsjælland"/>
-      </div>
-      <div class="gallery-item" data-cat="hegn" onclick="openLightbox(this.querySelector('img'))">
-        <img src="images/galleri/hegn8.webp" loading="lazy" alt="Hegn med vandrette lameller – moderne tømrerprojekt af Nikolaj Høyer"/>
-      </div>
-      <div class="gallery-item" data-cat="hegn" onclick="openLightbox(this.querySelector('img'))">
-        <img src="images/galleri/hegn9.webp" loading="lazy" alt="Hegn i naturlig træ med lodrette planker – tømrermester Nordsjælland"/>
-      </div>
-      <div class="gallery-item" data-cat="hegn" onclick="openLightbox(this.querySelector('img'))">
-        <img src="images/galleri/hegn10.webp" loading="lazy" alt="Trækonstruktion hegn med afstand og rytme – tømrerarbejde af Nikolaj Høyer"/>
-      </div>
-      <div class="gallery-item" data-cat="hegn" onclick="openLightbox(this.querySelector('img'))">
-        <img src="images/galleri/hegn12.webp" loading="lazy" alt="Hegn med præcis tilpasning og finish – tømrerprojekt i Nordsjælland"/>
-      </div>
-      <div class="gallery-item" data-cat="hegn" onclick="openLightbox(this.querySelector('img'))">
-        <img src="images/galleri/hegn14.webp" loading="lazy" alt="Flot havehegn i træ med fin afslutning – tømrermester Nikolaj Høyer"/>
-      </div>
-      <div class="gallery-item" data-cat="hegn" onclick="openLightbox(this.querySelector('img'))">
-        <img src="images/galleri/hegn15.webp" loading="lazy" alt="Hegn med lågeposte og elegant afslutning – tømrermester Nordsjælland"/>
-      </div>
-      <div class="gallery-item" data-cat="hegn" onclick="openLightbox(this.querySelector('img'))">
-        <img src="images/galleri/terrasse%20hegn1.webp" loading="lazy" alt="Kombination af terrasse og hegn – komplet tømrerprojekt af Nikolaj Høyer"/>
-      </div>
-      <div class="gallery-item" data-cat="hegn" onclick="openLightbox(this.querySelector('img'))">
-        <img src="images/galleri/terrasse%20og%20hegn4.webp" loading="lazy" alt="Terrasse med tilhørende hegn – udendørs tømrerarbejde i Nordsjælland"/>
-      </div>
-      <div class="gallery-item" data-cat="hegn" onclick="openLightbox(this.querySelector('img'))">
-        <img src="images/galleri/terrasse%20og%20hegn5.webp" loading="lazy" alt="Haveterrasse og hegn bygget i ét – tømrerprojekt af Nikolaj Høyer"/>
-      </div>
-      <div class="gallery-item" data-cat="hegn" onclick="openLightbox(this.querySelector('img'))">
-        <img src="images/galleri/terrasse%20og%20hegn7.webp" loading="lazy" alt="Komplet udendørs terrasse og hegn-løsning – Nikolaj Høyer tømrer"/>
-      </div>
-      <div class="gallery-item" data-cat="indvendigt" onclick="openLightbox(this.querySelector('img'))">
-        <img src="images/galleri/indend%C3%B8rs1.webp" loading="lazy" alt="Indendørs tømrerarbejde med fine detaljer – Nikolaj Høyer tømrermester"/>
-      </div>
-      <div class="gallery-item" data-cat="indvendigt" onclick="openLightbox(this.querySelector('img'))">
-        <img src="images/galleri/indend%C3%B8rs2.webp" loading="lazy" alt="Indvendig panelering og snedkerfærdighed – tømrerarbejde af Nikolaj Høyer"/>
-      </div>
-      <div class="gallery-item" data-cat="indvendigt" onclick="openLightbox(this.querySelector('img'))">
-        <img src="images/galleri/indend%C3%B8rs4.webp" loading="lazy" alt="Specialfremstillet indendørs tømrerkonstruktion – Nikolaj Høyer Nordsjælland"/>
-      </div>
-      <div class="gallery-item" data-cat="indvendigt" onclick="openLightbox(this.querySelector('img'))">
-        <img src="images/galleri/indend%C3%B8rs7.webp" loading="lazy" alt="Indendørs trækonstruktion med omhyggelig udførelse – tømrermester Nordsjælland"/>
-      </div>
-      <div class="gallery-item" data-cat="indvendigt" onclick="openLightbox(this.querySelector('img'))">
-        <img src="images/galleri/indend%C3%B8rs8.webp" loading="lazy" alt="Indvendig tømmerkonstruktion og panel – håndværk af Nikolaj Høyer"/>
-      </div>
-      <div class="gallery-item" data-cat="indvendigt" onclick="openLightbox(this.querySelector('img'))">
-        <img src="images/galleri/indend%C3%B8rs9.webp" loading="lazy" alt="Indendørs tømrerarbejde med præcision og kvalitet – Nordsjælland"/>
-      </div>
-      <div class="gallery-item" data-cat="indvendigt" onclick="openLightbox(this.querySelector('img'))">
-        <img src="images/galleri/indend%C3%B8rs10.webp" loading="lazy" alt="Skræddersyet indbygget garderobe med fyldingslåger – indvendigt tømrerarbejde af Nikolaj Høyer"/>
-      </div>
-      <div class="gallery-item" data-cat="ovrige" onclick="openLightbox(this.querySelector('img'))">
-        <img src="images/galleri/%C3%B8vrige1.webp" loading="lazy" alt="Øvrigt tømrerprojekt i Nordsjælland – håndværk af Nikolaj Høyer"/>
-      </div>
-      <div class="gallery-item" data-cat="ovrige" onclick="openLightbox(this.querySelector('img'))">
-        <img src="images/galleri/%C3%B8vrig2.webp" loading="lazy" alt="Specialopgave af tømrermester Nikolaj Høyer i Nordsjælland"/>
-      </div>
-      <div class="gallery-item" data-cat="ovrige" onclick="openLightbox(this.querySelector('img'))">
-        <img src="images/galleri/Tag1.webp" loading="lazy" alt="Tagkonstruktion udført af tømrer Nikolaj Høyer i Nordsjælland"/>
-      </div>
-      <div class="gallery-item" data-cat="ovrige" onclick="openLightbox(this.querySelector('img'))">
-        <img src="images/galleri/Tag2.webp" loading="lazy" alt="Tagarbejde og konstruktion udført af tømrermester Nikolaj Høyer"/>
-      </div>
-    </div>
+    <div class="gallery-grid">
+        <button type="button" class="gallery-item" data-cat="terrasse"><img src="images/galleri/terrasse1.webp" loading="lazy" alt="Træterrasse med trykimprægneret bræddegulv – tømrerarbejde i Nordsjælland" width="400" height="300"/></button>
+        <button type="button" class="gallery-item" data-cat="terrasse"><img src="images/galleri/terrasse2.webp" loading="lazy" alt="Trædæk med præcise afstandsholdere – udendørs tømrerprojekt af Nikolaj Høyer" width="400" height="300"/></button>
+        <button type="button" class="gallery-item" data-cat="terrasse"><img src="images/galleri/terrasse3.webp" loading="lazy" alt="Rumlig haveterrasse i naturligt træ – udført af tømrermester Nikolaj Høyer" width="400" height="300"/></button>
+        <button type="button" class="gallery-item" data-cat="terrasse"><img src="images/galleri/terrasse4.webp" loading="lazy" alt="Trædæk monteret op ad facade – terrasse i Nordsjælland af Nikolaj Høyer" width="400" height="300"/></button>
+        <button type="button" class="gallery-item" data-cat="terrasse"><img src="images/galleri/terrasse5.webp" loading="lazy" alt="Træterrasse med fine finish-detaljer – håndværk af tømrermester Nikolaj Høyer" width="400" height="300"/></button>
+        <button type="button" class="gallery-item" data-cat="terrasse"><img src="images/galleri/terrasse6.webp" loading="lazy" alt="Hævet træterrasse med solide undergurt – tømrermester Nordsjælland" width="400" height="300"/></button>
+        <button type="button" class="gallery-item" data-cat="terrasse"><img src="images/galleri/terrasse7.webp" loading="lazy" alt="Stor flad terrasse med tæt bræddegulv – udendørs tømrerarbejde i Nordsjælland" width="400" height="300"/></button>
+        <button type="button" class="gallery-item" data-cat="terrasse"><img src="images/galleri/terrasse8.webp" loading="lazy" alt="Terrasse med diagonalt bræddegulv – tømrerprojekt af Nikolaj Høyer" width="400" height="300"/></button>
+        <button type="button" class="gallery-item" data-cat="terrasse"><img src="images/galleri/terrasse10.webp" loading="lazy" alt="Træterrasse med naturlig træfarve – udendørs tømrerarbejde Nordsjælland" width="400" height="300"/></button>
+        <button type="button" class="gallery-item" data-cat="terrasse"><img src="images/galleri/terrasse11.webp" loading="lazy" alt="Ny træterrasse med præcis tilskæring – håndværksprojekt af Nikolaj Høyer" width="400" height="300"/></button>
+        <button type="button" class="gallery-item" data-cat="terrasse"><img src="images/galleri/terrasse12.webp" loading="lazy" alt="Haveterrasse i høj kvalitet – tømrermester Nikolaj Høyer Nordsjælland" width="400" height="300"/></button>
+        <button type="button" class="gallery-item" data-cat="terrasse"><img src="images/galleri/terrasse15.webp" loading="lazy" alt="Åben terrasse med bred udsigt – tømrerarbejde af Nikolaj Høyer" width="400" height="300"/></button>
+        <button type="button" class="gallery-item" data-cat="terrasse"><img src="images/galleri/terrasse16.webp" loading="lazy" alt="Lavt liggende terrasse langs hus – udendørs tømrerprojekt Nordsjælland" width="400" height="300"/></button>
+        <button type="button" class="gallery-item" data-cat="terrasse"><img src="images/galleri/terrasse18.webp" loading="lazy" alt="Terrasse med fin kant-afslutning – håndværk af Nikolaj Høyer tømrer" width="400" height="300"/></button>
+        <button type="button" class="gallery-item" data-cat="terrasse"><img src="images/galleri/terrasse19.webp" loading="lazy" alt="Fladt trædæk med nøjagtig bræddeopstilling – tømrerarbejde i Nordsjælland" width="400" height="300"/></button>
+        <button type="button" class="gallery-item" data-cat="terrasse"><img src="images/galleri/terrasse20.webp" loading="lazy" alt="Terrasse med symmetrisk bræddeopstilling – udendørs projekt af Nikolaj Høyer" width="400" height="300"/></button>
+        <button type="button" class="gallery-item" data-cat="terrasse"><img src="images/galleri/terrasse21.webp" loading="lazy" alt="Træterrasse med varmt tonede brædder – tømrermester Nordsjælland" width="400" height="300"/></button>
+        <button type="button" class="gallery-item" data-cat="terrasse"><img src="images/galleri/terrasse22.webp" loading="lazy" alt="Rummelig terrasse med nyt trædæk – håndværk af Nikolaj Høyer tømrer" width="400" height="300"/></button>
+        <button type="button" class="gallery-item" data-cat="terrasse"><img src="images/galleri/terrasse23.webp" loading="lazy" alt="Terrasse i hjørne med præcis vinkelskæring – tømrerprojekt Nordsjælland" width="400" height="300"/></button>
+        <button type="button" class="gallery-item" data-cat="terrasse"><img src="images/galleri/terrasse24.webp" loading="lazy" alt="Kompakt træterrasse foran hoveddør – udendørs tømrerarbejde af Nikolaj Høyer" width="400" height="300"/></button>
+        <button type="button" class="gallery-item" data-cat="terrasse"><img src="images/galleri/terrasse25.webp" loading="lazy" alt="Terrasse med fin overfladebehandling – tømrermester Nikolaj Høyer" width="400" height="300"/></button>
+        <button type="button" class="gallery-item" data-cat="terrasse"><img src="images/galleri/terrasse26.webp" loading="lazy" alt="Bred terrasse med god stabilitet – tømrerarbejde i Nordsjælland" width="400" height="300"/></button>
+        <button type="button" class="gallery-item" data-cat="terrasse"><img src="images/galleri/terrasse27.webp" loading="lazy" alt="Træterrasse med smuk afslutning og kvalitetsbrædder – Nikolaj Høyer" width="400" height="300"/></button>
+        <button type="button" class="gallery-item" data-cat="hegn"><img src="images/galleri/Hegn1.webp" loading="lazy" alt="Lodret plankeværk med ensartet afstand – tømrermester Nordsjælland" width="400" height="300"/></button>
+        <button type="button" class="gallery-item" data-cat="hegn"><img src="images/galleri/hegn2.webp" loading="lazy" alt="Trykimprægneret plankehegn langs ejendomsgrænse – tømrerprojekt af Nikolaj Høyer" width="400" height="300"/></button>
+        <button type="button" class="gallery-item" data-cat="hegn"><img src="images/galleri/hegn3.webp" loading="lazy" alt="Hegn med symmetrisk konstruktion og solid kvalitet – Nikolaj Høyer" width="400" height="300"/></button>
+        <button type="button" class="gallery-item" data-cat="hegn"><img src="images/galleri/hegn4.webp" loading="lazy" alt="Havehegn med låge – tømrerprojekt i Nordsjælland af Nikolaj Høyer" width="400" height="300"/></button>
+        <button type="button" class="gallery-item" data-cat="hegn"><img src="images/galleri/hegn5.webp" loading="lazy" alt="Nyt privatlivshegn i træ – udendørs tømrerarbejde af Nikolaj Høyer" width="400" height="300"/></button>
+        <button type="button" class="gallery-item" data-cat="hegn"><img src="images/galleri/hegn6.webp" loading="lazy" alt="Hvidt gelænder med diamantmønster – hegn og gelænder af Nikolaj Høyer" width="400" height="300"/></button>
+        <button type="button" class="gallery-item" data-cat="hegn"><img src="images/galleri/hegn7.webp" loading="lazy" alt="Massivt plankehegn mod nabo – tømrerprojekt i Nordsjælland" width="400" height="300"/></button>
+        <button type="button" class="gallery-item" data-cat="hegn"><img src="images/galleri/hegn8.webp" loading="lazy" alt="Hegn med vandrette lameller – moderne tømrerprojekt af Nikolaj Høyer" width="400" height="300"/></button>
+        <button type="button" class="gallery-item" data-cat="hegn"><img src="images/galleri/hegn9.webp" loading="lazy" alt="Hegn i naturlig træ med lodrette planker – tømrermester Nordsjælland" width="400" height="300"/></button>
+        <button type="button" class="gallery-item" data-cat="hegn"><img src="images/galleri/hegn10.webp" loading="lazy" alt="Trækonstruktion hegn med afstand og rytme – tømrerarbejde af Nikolaj Høyer" width="400" height="300"/></button>
+        <button type="button" class="gallery-item" data-cat="hegn"><img src="images/galleri/hegn12.webp" loading="lazy" alt="Hegn med præcis tilpasning og finish – tømrerprojekt i Nordsjælland" width="400" height="300"/></button>
+        <button type="button" class="gallery-item" data-cat="hegn"><img src="images/galleri/hegn14.webp" loading="lazy" alt="Flot havehegn i træ med fin afslutning – tømrermester Nikolaj Høyer" width="400" height="300"/></button>
+        <button type="button" class="gallery-item" data-cat="hegn"><img src="images/galleri/hegn15.webp" loading="lazy" alt="Hegn med lågeposte og elegant afslutning – tømrermester Nordsjælland" width="400" height="300"/></button>
+        <button type="button" class="gallery-item" data-cat="hegn"><img src="images/galleri/terrasse%20hegn1.webp" loading="lazy" alt="Kombination af terrasse og hegn – komplet tømrerprojekt af Nikolaj Høyer" width="400" height="300"/></button>
+        <button type="button" class="gallery-item" data-cat="hegn"><img src="images/galleri/terrasse%20og%20hegn4.webp" loading="lazy" alt="Terrasse med tilhørende hegn – udendørs tømrerarbejde i Nordsjælland" width="400" height="300"/></button>
+        <button type="button" class="gallery-item" data-cat="hegn"><img src="images/galleri/terrasse%20og%20hegn5.webp" loading="lazy" alt="Haveterrasse og hegn bygget i ét – tømrerprojekt af Nikolaj Høyer" width="400" height="300"/></button>
+        <button type="button" class="gallery-item" data-cat="hegn"><img src="images/galleri/terrasse%20og%20hegn7.webp" loading="lazy" alt="Komplet udendørs terrasse og hegn-løsning – Nikolaj Høyer tømrer" width="400" height="300"/></button>
+        <button type="button" class="gallery-item" data-cat="indvendigt"><img src="images/galleri/indend%C3%B8rs1.webp" loading="lazy" alt="Indendørs tømrerarbejde med fine detaljer – Nikolaj Høyer tømrermester" width="400" height="300"/></button>
+        <button type="button" class="gallery-item" data-cat="indvendigt"><img src="images/galleri/indend%C3%B8rs2.webp" loading="lazy" alt="Indvendig panelering og snedkerfærdighed – tømrerarbejde af Nikolaj Høyer" width="400" height="300"/></button>
+        <button type="button" class="gallery-item" data-cat="indvendigt"><img src="images/galleri/indend%C3%B8rs4.webp" loading="lazy" alt="Specialfremstillet indendørs tømrerkonstruktion – Nikolaj Høyer Nordsjælland" width="400" height="300"/></button>
+        <button type="button" class="gallery-item" data-cat="indvendigt"><img src="images/galleri/indend%C3%B8rs7.webp" loading="lazy" alt="Indendørs trækonstruktion med omhyggelig udførelse – tømrermester Nordsjælland" width="400" height="300"/></button>
+        <button type="button" class="gallery-item" data-cat="indvendigt"><img src="images/galleri/indend%C3%B8rs8.webp" loading="lazy" alt="Indvendig tømmerkonstruktion og panel – håndværk af Nikolaj Høyer" width="400" height="300"/></button>
+        <button type="button" class="gallery-item" data-cat="indvendigt"><img src="images/galleri/indend%C3%B8rs9.webp" loading="lazy" alt="Indendørs tømrerarbejde med præcision og kvalitet – Nordsjælland" width="400" height="300"/></button>
+        <button type="button" class="gallery-item" data-cat="indvendigt"><img src="images/galleri/indend%C3%B8rs10.webp" loading="lazy" alt="Skræddersyet indbygget garderobe med fyldingslåger – indvendigt tømrerarbejde af Nikolaj Høyer" width="400" height="300"/></button>
+        <button type="button" class="gallery-item" data-cat="ovrige"><img src="images/galleri/%C3%B8vrige1.webp" loading="lazy" alt="Øvrigt tømrerprojekt i Nordsjælland – håndværk af Nikolaj Høyer" width="400" height="300"/></button>
+        <button type="button" class="gallery-item" data-cat="ovrige"><img src="images/galleri/%C3%B8vrig2.webp" loading="lazy" alt="Specialopgave af tømrermester Nikolaj Høyer i Nordsjælland" width="400" height="300"/></button>
+        <button type="button" class="gallery-item" data-cat="ovrige"><img src="images/galleri/Tag1.webp" loading="lazy" alt="Tagkonstruktion udført af tømrer Nikolaj Høyer i Nordsjælland" width="400" height="300"/></button>
+        <button type="button" class="gallery-item" data-cat="ovrige"><img src="images/galleri/Tag2.webp" loading="lazy" alt="Tagarbejde og konstruktion udført af tømrermester Nikolaj Høyer" width="400" height="300"/></button>
     </div>
   </section>
 
-  <section class="section contact" id="kontakt">
+  <section class="section" id="kontakt">
     <div class="contact-inner">
       <div class="reveal">
-        <span class="section-label">Kontakt</span>
         <h2 class="section-title">Lad os tale om dit projekt</h2>
-        <p class="section-sub">Jeg giver altid et gratis og uforpligtende tilbud. Ring eller skriv.</p>
-        <div class="contact-details">
-          <div class="contact-item"><div class="contact-item-label">Telefon</div><div class="contact-item-val"><a href="tel:+4553542726">+45 53 54 27 26</a></div></div>
-          <div class="contact-item"><div class="contact-item-label">Email</div><div class="contact-item-val"><a href="mailto:nikolaj.hyer@gmail.com">nikolaj.hyer@gmail.com</a></div></div>
-          <div class="contact-item"><div class="contact-item-label">Arbejdsområde</div><div class="contact-item-val">Hele Nordsjælland</div></div>
-          <div class="contact-item"><div class="contact-item-label">Åbningstider</div><div class="contact-item-val">Man–Fre: 7–17</div></div>
-        </div>
+        <p class="section-sub">Du får altid et gratis og uforpligtende tilbud. Ring eller skriv.</p>
+        <dl class="contact-details">
+          <div class="contact-item"><dt>Telefon</dt><dd><a href="tel:+4553542726">+45 53 54 27 26</a></dd></div>
+          <div class="contact-item"><dt>E-mail</dt><dd><a href="mailto:nikolaj.hyer@gmail.com">nikolaj.hyer@gmail.com</a></dd></div>
+          <div class="contact-item"><dt>Arbejdsområde</dt><dd>Hele Nordsjælland</dd></div>
+          <div class="contact-item"><dt>Åbningstider</dt><dd>Mandag til fredag kl. 7 til 17</dd></div>
+        </dl>
       </div>
-      <form class="contact-form reveal" action="https://formspree.io/f/xdaprqgz" method="POST">
+      <form class="contact-form reveal" id="contact-form" action="https://formspree.io/f/xdaprqgz" method="POST">
         <div class="form-row">
-          <input type="text" name="navn" placeholder="Dit navn" required/>
-          <input type="tel" name="telefon" placeholder="Telefonnummer"/>
+          <div><label for="f-navn">Navn</label><input type="text" id="f-navn" name="navn" placeholder="Dit navn" autocomplete="name" required/></div>
+          <div><label for="f-tlf">Telefon</label><input type="tel" id="f-tlf" name="telefon" placeholder="Telefonnummer" autocomplete="tel"/></div>
         </div>
-        <input type="email" name="email" placeholder="Email adresse" required/>
-        <select name="emne"><option value="" disabled selected>Hvad handler det om?</option><option value="terrasse">Terrasse</option><option value="hegn">Hegn & afskærmning</option><option value="andet">Andet tømrerarbejde</option></select>
-        <textarea name="besked" placeholder="Beskriv kort hvad du ønsker – areal, materiale, ønsket tidsramme..."></textarea>
-        <button class="btn-primary" type="submit">Send besked →</button>
+        <label for="f-email">E-mail</label>
+        <input type="email" id="f-email" name="email" placeholder="E-mailadresse" autocomplete="email" required/>
+        <label for="f-emne">Emne</label>
+        <select id="f-emne" name="emne">
+          <option value="" disabled selected>Hvad handler det om?</option>
+          <option value="terrasse">Terrasse</option>
+          <option value="hegn">Hegn og afskærmning</option>
+          <option value="carport">Carport, skur eller udestue</option>
+          <option value="renovering">Renovering og vedligehold</option>
+          <option value="indendors">Indendørs tømrerarbejde</option>
+          <option value="andet">Andet</option>
+        </select>
+        <label for="f-besked">Besked</label>
+        <textarea id="f-besked" name="besked" placeholder="Beskriv kort hvad du ønsker, f.eks. areal, materiale og tidsramme"></textarea>
+        <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" style="display:none"/>
+        <button class="btn" type="submit">Send besked</button>
+        <p class="form-status" id="form-status" role="status"></p>
       </form>
     </div>
   </section>
+  </main>
 
-  <!-- COOKIE BANNER -->
-  <div id="cookie-banner" style="display:none; position:fixed; bottom:0; left:0; right:0; z-index:9999; background:#1a140d; color:rgba(255,255,255,0.88); padding:1.2rem 2rem; display:flex; align-items:center; justify-content:space-between; gap:1.5rem; flex-wrap:wrap; border-top:1px solid rgba(255,255,255,0.1);">
-    <p style="margin:0; font-size:0.82rem; line-height:1.6; max-width:680px;">Vi bruger cookies til at huske dine præferencer og forbedre din oplevelse. Ved at fortsætte accepterer du vores brug af cookies.</p>
-    <div style="display:flex; gap:0.75rem; flex-shrink:0;">
-      <button onclick="cookieAccept()" style="background:white; color:#1a140d; border:none; padding:0.6rem 1.4rem; font-family:'Outfit',sans-serif; font-size:0.82rem; font-weight:500; cursor:pointer;">Accepter</button>
-      <button onclick="cookieDecline()" style="background:transparent; color:rgba(255,255,255,0.6); border:1px solid rgba(255,255,255,0.2); padding:0.6rem 1.4rem; font-family:'Outfit',sans-serif; font-size:0.82rem; cursor:pointer;">Afvis</button>
+  <footer class="footer">
+    <span class="footer-name">Tømrer Nikolaj Høyer</span>
+    <span>CVR 42435120 · Nordsjælland · <a href="privatlivspolitik.html">Privatlivspolitik</a></span>
+    <span>Made by <a href="https://nexter.dk" rel="noopener">Nexter.dk</a></span>
+  </footer>
+
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Billedvisning">
+    <button type="button" class="lightbox-close" aria-label="Luk">&times;</button>
+    <button type="button" class="lightbox-prev" aria-label="Forrige billede">&#8249;</button>
+    <img id="lightbox-img" src="" alt=""/>
+    <button type="button" class="lightbox-next" aria-label="Næste billede">&#8250;</button>
+  </div>
+
+  <div class="cookie-banner" id="cookie-banner" role="region" aria-label="Cookies" hidden>
+    <p>Siden bruger ingen sporing eller statistikcookies. Vi gemmer kun dit valg her i browseren. <a href="privatlivspolitik.html">Læs privatlivspolitikken</a>.</p>
+    <div class="cookie-actions">
+      <button type="button" class="cookie-accept">Accepter</button>
+      <button type="button" class="cookie-decline">Afvis</button>
     </div>
   </div>
 
-  <footer>
-    <div class="footer-logo">Nikolaj Høyer · Tømrer</div>
-    <p>CVR: 42435120 · Nordsjælland · © 2026</p>
-    <p>Hjemmeside lavet af Nexter.dk</p>
-  </footer>
-
-  <script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script>
-    const reveals = document.querySelectorAll('.reveal');
-    if ('IntersectionObserver' in window) {
-      const observer = new IntersectionObserver(entries => {
-        entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('visible'); });
-      }, { threshold: 0, rootMargin: '0px 0px -40px 0px' });
-      reveals.forEach(el => observer.observe(el));
-    } else {
-      reveals.forEach(el => el.classList.add('visible'));
-    }
-
-    document.querySelectorAll('a[href^="#"]').forEach(a => {
-      a.addEventListener('click', e => {
-        const t = document.querySelector(a.getAttribute('href'));
-        if (t) { e.preventDefault(); t.scrollIntoView({ behavior: 'smooth' }); }
-      });
-    });
-
-    // Services carousel
-    let svcIdx = 0;
-    let svcTimer = null;
-    function svcVisible() {
-      return window.innerWidth > 900 ? 3 : window.innerWidth > 540 ? 2 : 1;
-    }
-    function svcCarousel(dir) {
-      const track = document.getElementById('svc-track');
-      const total = track.children.length;
-      const visible = svcVisible();
-      const max = total - visible;
-      if (dir === 1 && svcIdx >= max) { svcIdx = 0; }
-      else { svcIdx = Math.max(0, Math.min(svcIdx + dir, max)); }
-      const card = track.children[0];
-      const gap = 24;
-      track.style.transform = 'translateX(-' + (svcIdx * (card.offsetWidth + gap)) + 'px)';
-      document.getElementById('svc-prev').disabled = svcIdx === 0;
-      document.getElementById('svc-next').disabled = svcIdx >= max;
-    }
-    function svcResetTimer() {
-      clearInterval(svcTimer);
-      svcTimer = setInterval(function() { svcCarousel(1); }, 8000);
-    }
-    // Pause on hover (desktop), resume on leave
-    document.querySelector('.services-carousel').addEventListener('mouseenter', function() { clearInterval(svcTimer); });
-    document.querySelector('.services-carousel').addEventListener('mouseleave', svcResetTimer);
-    // Manual buttons reset timer
-    document.getElementById('svc-prev').addEventListener('click', svcResetTimer);
-    document.getElementById('svc-next').addEventListener('click', svcResetTimer);
-    window.addEventListener('resize', function() { svcIdx = 0; svcCarousel(0); });
-    svcResetTimer();
-
-    let calcType = 'terrasse';
-    const traesorter = ['Trykimprægneret fyr','Thermofyr','Jatoba','Cumaru','Ipé'];
-    const traePriser = [650,950,1250,1300,1600];
-    const komplexLabels = ['Enkel','Standard','Hævet / L-form'];
-    const komplexFactor = [1.0,1.25,1.6];
-    const gelaenderLabels = ['Nej','Enkelt side','Rundt'];
-    const hegntyper = ['Plankeværk','Lodret lamel','Vandret lamel'];
-    const hegntypeFactor = [1.0,1.1,1.15];
-    const laageLabels = ['Ingen','Enkelt låge','Dobbelt låge'];
-    const laagePris = [0,3200,5500];
-
-    function cfmt(n) { return 'fra ' + Math.round(n/500)*500 + ' kr.'; }
-
-    function calcSetType(t) {
-      calcType = t;
-      document.querySelectorAll('.calc-tab').forEach((b,i) => b.classList.toggle('active',(i===0&&t==='terrasse')||(i===1&&t==='hegn')));
-      document.getElementById('c-terrasse-sliders').style.display = t==='terrasse' ? '' : 'none';
-      document.getElementById('c-hegn-sliders').style.display = t==='hegn' ? '' : 'none';
-      calcUpdate();
-    }
-
-    function calcUpdate() {
-      let total=0;
-      if (calcType==='terrasse') {
-        const areal=+document.getElementById('c-areal').value;
-        const ts=+document.getElementById('c-traesort').value;
-        const kx=+document.getElementById('c-komplex').value;
-        const gel=+document.getElementById('c-gelaender').value;
-        const ned=+document.getElementById('c-nedrivning').value;
-        document.getElementById('c-areal-out').textContent=areal+' m²';
-        document.getElementById('c-traesort-out').textContent=traesorter[ts];
-        document.getElementById('c-komplex-out').textContent=komplexLabels[kx];
-        document.getElementById('c-gelaender-out').textContent=gelaenderLabels[gel];
-        document.getElementById('c-nedrivning-out').textContent=ned?'Ja':'Nej';
-        document.querySelectorAll('#c-traetags .c-tag').forEach((el,i)=>el.classList.toggle('active',i===ts));
-        const prM2=(traePriser[ts]+550)*komplexFactor[kx];
-        total=areal*prM2;
-        if(gel===1) total+=areal*0.4*950;
-        if(gel===2) total+=Math.sqrt(areal)*4*950;
-        if(ned) total+=areal*180+2500;
-        total*=1.25;
-      } else {
-        const meter=+document.getElementById('c-meter').value;
-        const hoejde=+document.getElementById('c-hoejde').value;
-        const ht=+document.getElementById('c-hegntype').value;
-        const laage=+document.getElementById('c-laage').value;
-        const gammel=+document.getElementById('c-gammel').value;
-        document.getElementById('c-meter-out').textContent=meter+' m';
-        document.getElementById('c-hoejde-out').textContent=hoejde+' cm';
-        document.getElementById('c-hegntype-out').textContent=hegntyper[ht];
-        document.getElementById('c-laage-out').textContent=laageLabels[laage];
-        document.getElementById('c-gammel-out').textContent=gammel?'Ja':'Nej';
-        document.querySelectorAll('#c-hegntags .c-tag').forEach((el,i)=>el.classList.toggle('active',i===ht));
-        const hoejdeFactor=0.7+(hoejde-120)/100*0.3;
-        const prM=(380+280)*hegntypeFactor[ht]*hoejdeFactor;
-        total=meter*prM+laagePris[laage];
-        if(gammel) total+=meter*120+1500;
-        total*=1.25;
-      }
-      document.getElementById('c-total').textContent=cfmt(total);
-    }
-    calcUpdate();
-
-    // Cookie samtykke
-    function cookieAccept() {
-      localStorage.setItem('cookie_consent','accepted');
-      document.getElementById('cookie-banner').style.display='none';
-    }
-    function cookieDecline() {
-      localStorage.setItem('cookie_consent','declined');
-      document.getElementById('cookie-banner').style.display='none';
-    }
-    if (!localStorage.getItem('cookie_consent')) {
-      document.getElementById('cookie-banner').style.display='flex';
-    }
-
-    // Lightbox
-    let lightboxItems = [];
-    let lightboxIndex = 0;
-    function openLightbox(el) {
-      lightboxItems = Array.from(document.querySelectorAll('.gallery-item img'));
-      lightboxIndex = lightboxItems.indexOf(el);
-      document.getElementById('lightbox-img').src = lightboxItems[lightboxIndex].src;
-      document.getElementById('lightbox').classList.add('active');
-    }
-    function closeLightbox() { document.getElementById('lightbox').classList.remove('active'); }
-    function lightboxNav(dir) {
-      lightboxIndex = (lightboxIndex + dir + lightboxItems.length) % lightboxItems.length;
-      document.getElementById('lightbox-img').src = lightboxItems[lightboxIndex].src;
-    }
-    document.addEventListener('keydown', e => {
-      const lb = document.getElementById('lightbox');
-      if (!lb.classList.contains('active')) return;
-      if (e.key === 'Escape') closeLightbox();
-      if (e.key === 'ArrowLeft') lightboxNav(-1);
-      if (e.key === 'ArrowRight') lightboxNav(1);
-    });
-
-    // Parallax på editorial billeder
-    (function() {
-      var imgs = document.querySelectorAll('.editorial-img img');
-      if (!imgs.length) return;
-      function update() {
-        imgs.forEach(function(img) {
-          var rect = img.closest('.editorial').getBoundingClientRect();
-          var center = rect.top + rect.height / 2 - window.innerHeight / 2;
-          img.style.transform = 'scale(1.08) translateY(' + (center * 0.06) + 'px)';
-        });
-      }
-      window.addEventListener('scroll', update, { passive: true });
-      update();
-    })();
-
-    function toggleMobileMenu() {
-      var btn = document.getElementById('hamburger');
-      var menu = document.getElementById('mobileMenu');
-      btn.classList.toggle('open');
-      menu.classList.toggle('open');
-      document.body.style.overflow = menu.classList.contains('open') ? 'hidden' : '';
-    }
-    function closeMobileMenu() {
-      document.getElementById('hamburger').classList.remove('open');
-      document.getElementById('mobileMenu').classList.remove('open');
-      document.body.style.overflow = '';
-    }
-    function filterGallery(cat, btn) {
-      document.querySelectorAll('.gf-btn').forEach(function(b) { b.classList.remove('active'); });
-      if (btn) btn.classList.add('active');
-      document.querySelectorAll('.gallery-item').forEach(function(item) {
-        item.style.display = (cat === 'alle' || item.getAttribute('data-cat') === cat) ? '' : 'none';
-      });
-    }
-  </script>
-
-  <div class="lightbox" id="lightbox">
-    <button class="lightbox-close" onclick="closeLightbox()">×</button>
-    <button class="lightbox-prev" onclick="lightboxNav(-1)">&#8249;</button>
-    <img id="lightbox-img" src="" alt=""/>
-    <button class="lightbox-next" onclick="lightboxNav(1)">&#8250;</button>
-  </div>
-
+  <script src="js/main.js?v=20261217" defer></script>
 </body>
 </html>
